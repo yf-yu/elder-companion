@@ -1,1041 +1,6 @@
 {
-  "generated_at": "2026-11-28T04:10:37.041958+00:00",
+  "generated_at": "2026-11-29T03:12:27.101569+00:00",
   "items": [
-    {
-      "id": "alert-47e28b9bdb25b04b7562af25",
-      "category": "天氣警示",
-      "title": "陸上強風特報(黃色燈號)",
-      "summary": "東北風明顯偏強，28日上午至29日晚上桃園市、新竹市、新竹縣、苗栗縣、臺中市、彰化縣、雲林縣、嘉義縣、臺南市、屏東縣、臺東縣(含蘭嶼、綠島)、澎湖縣、連江縣局部地區有平均風6級以上或陣風8級以上發生的機率(黃色燈號)，請注意。",
-      "cities": [
-        "桃園市",
-        "新竹市",
-        "新竹縣",
-        "苗栗縣",
-        "臺中市",
-        "彰化縣",
-        "雲林縣",
-        "嘉義縣",
-        "臺南市",
-        "屏東縣",
-        "臺東縣",
-        "澎湖縣",
-        "連江縣"
-      ],
-      "district": "",
-      "starts_at": "2026-11-28T10:27:00+08:00",
-      "ends_at": "2026-11-29T23:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/",
-      "api_id": "W-C0033-006"
-    },
-    {
-      "id": "weather-10add9e7eb76744574ced484",
-      "category": "天氣預報",
-      "title": "新竹縣天氣｜晴時多雲",
-      "summary": "氣溫 19～24°C，降雨機率 0%。",
-      "cities": [
-        "新竹縣"
-      ],
-      "district": "",
-      "starts_at": "2026-11-28T12:00:00+08:00",
-      "ends_at": "2026-11-28T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-136c55ca2381f4c4207779c8",
-      "category": "天氣預報",
-      "title": "臺北市天氣｜晴時多雲",
-      "summary": "氣溫 19～24°C，降雨機率 10%。",
-      "cities": [
-        "臺北市"
-      ],
-      "district": "",
-      "starts_at": "2026-11-28T12:00:00+08:00",
-      "ends_at": "2026-11-28T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-13ceb013fe5c36b823345c90",
-      "category": "天氣預報",
-      "title": "彰化縣天氣｜晴時多雲",
-      "summary": "氣溫 20～26°C，降雨機率 0%。",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2026-11-28T12:00:00+08:00",
-      "ends_at": "2026-11-28T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-14adae1afc1011c91065784a",
-      "category": "天氣預報",
-      "title": "高雄市天氣｜陰天",
-      "summary": "氣溫 25～28°C，降雨機率 20%。",
-      "cities": [
-        "高雄市"
-      ],
-      "district": "",
-      "starts_at": "2026-11-28T12:00:00+08:00",
-      "ends_at": "2026-11-28T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-19b4dee62b3c20a9deba7944",
-      "category": "天氣預報",
-      "title": "臺南市天氣｜多雲",
-      "summary": "氣溫 22～27°C，降雨機率 20%。",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2026-11-28T12:00:00+08:00",
-      "ends_at": "2026-11-28T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-232615182f0d826e4fb70bd0",
-      "category": "天氣預報",
-      "title": "苗栗縣天氣｜晴時多雲",
-      "summary": "氣溫 18～24°C，降雨機率 0%。",
-      "cities": [
-        "苗栗縣"
-      ],
-      "district": "",
-      "starts_at": "2026-11-28T12:00:00+08:00",
-      "ends_at": "2026-11-28T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-2525fa9a97e222f2332a49cf",
-      "category": "天氣預報",
-      "title": "基隆市天氣｜晴時多雲",
-      "summary": "氣溫 20～22°C，降雨機率 10%。",
-      "cities": [
-        "基隆市"
-      ],
-      "district": "",
-      "starts_at": "2026-11-28T12:00:00+08:00",
-      "ends_at": "2026-11-28T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-281f2a3212d3a40f66e1a2b1",
-      "category": "天氣預報",
-      "title": "澎湖縣天氣｜晴時多雲",
-      "summary": "氣溫 21～24°C，降雨機率 0%。",
-      "cities": [
-        "澎湖縣"
-      ],
-      "district": "",
-      "starts_at": "2026-11-28T12:00:00+08:00",
-      "ends_at": "2026-11-28T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-394cdb03a33d49b0a7b076a9",
-      "category": "天氣預報",
-      "title": "花蓮縣天氣｜陰天",
-      "summary": "氣溫 20～23°C，降雨機率 20%。",
-      "cities": [
-        "花蓮縣"
-      ],
-      "district": "",
-      "starts_at": "2026-11-28T12:00:00+08:00",
-      "ends_at": "2026-11-28T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-4a50930740271395951af528",
-      "category": "天氣預報",
-      "title": "金門縣天氣｜晴時多雲",
-      "summary": "氣溫 19～24°C，降雨機率 0%。",
-      "cities": [
-        "金門縣"
-      ],
-      "district": "",
-      "starts_at": "2026-11-28T12:00:00+08:00",
-      "ends_at": "2026-11-28T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-561b6802435fa06e70807927",
-      "category": "天氣預報",
-      "title": "臺中市天氣｜晴時多雲",
-      "summary": "氣溫 21～26°C，降雨機率 0%。",
-      "cities": [
-        "臺中市"
-      ],
-      "district": "",
-      "starts_at": "2026-11-28T12:00:00+08:00",
-      "ends_at": "2026-11-28T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-62b5aa38156ced60e5a4bf4b",
-      "category": "天氣預報",
-      "title": "南投縣天氣｜晴時多雲",
-      "summary": "氣溫 21～26°C，降雨機率 0%。",
-      "cities": [
-        "南投縣"
-      ],
-      "district": "",
-      "starts_at": "2026-11-28T12:00:00+08:00",
-      "ends_at": "2026-11-28T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-6471616314bf83ee3182ee4b",
-      "category": "天氣預報",
-      "title": "雲林縣天氣｜多雲",
-      "summary": "氣溫 20～25°C，降雨機率 0%。",
-      "cities": [
-        "雲林縣"
-      ],
-      "district": "",
-      "starts_at": "2026-11-28T12:00:00+08:00",
-      "ends_at": "2026-11-28T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-687055b30f5e6fb5c3171cbb",
-      "category": "天氣預報",
-      "title": "連江縣天氣｜晴時多雲",
-      "summary": "氣溫 18～21°C，降雨機率 0%。",
-      "cities": [
-        "連江縣"
-      ],
-      "district": "",
-      "starts_at": "2026-11-28T12:00:00+08:00",
-      "ends_at": "2026-11-28T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-6d8d0b97dfdb222dcd6b8ed8",
-      "category": "天氣預報",
-      "title": "新竹市天氣｜晴時多雲",
-      "summary": "氣溫 19～24°C，降雨機率 0%。",
-      "cities": [
-        "新竹市"
-      ],
-      "district": "",
-      "starts_at": "2026-11-28T12:00:00+08:00",
-      "ends_at": "2026-11-28T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-73c007987a476774a358ceca",
-      "category": "天氣預報",
-      "title": "宜蘭縣天氣｜晴時多雲",
-      "summary": "氣溫 19～24°C，降雨機率 10%。",
-      "cities": [
-        "宜蘭縣"
-      ],
-      "district": "",
-      "starts_at": "2026-11-28T12:00:00+08:00",
-      "ends_at": "2026-11-28T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-94597a6e2bcefbf0235f9ce2",
-      "category": "天氣預報",
-      "title": "臺東縣天氣｜陰天",
-      "summary": "氣溫 20～24°C，降雨機率 20%。",
-      "cities": [
-        "臺東縣"
-      ],
-      "district": "",
-      "starts_at": "2026-11-28T12:00:00+08:00",
-      "ends_at": "2026-11-28T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-a0513e7602d1a933e75b5942",
-      "category": "天氣預報",
-      "title": "新北市天氣｜晴時多雲",
-      "summary": "氣溫 19～24°C，降雨機率 10%。",
-      "cities": [
-        "新北市"
-      ],
-      "district": "",
-      "starts_at": "2026-11-28T12:00:00+08:00",
-      "ends_at": "2026-11-28T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-a5c3ac5b1370ab1475a2e362",
-      "category": "天氣預報",
-      "title": "桃園市天氣｜晴時多雲",
-      "summary": "氣溫 19～23°C，降雨機率 0%。",
-      "cities": [
-        "桃園市"
-      ],
-      "district": "",
-      "starts_at": "2026-11-28T12:00:00+08:00",
-      "ends_at": "2026-11-28T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-af012947cacd942bffcdd2f5",
-      "category": "天氣預報",
-      "title": "屏東縣天氣｜陰天",
-      "summary": "氣溫 23～26°C，降雨機率 20%。",
-      "cities": [
-        "屏東縣"
-      ],
-      "district": "",
-      "starts_at": "2026-11-28T12:00:00+08:00",
-      "ends_at": "2026-11-28T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-b42f1dcdef916d457ef90af2",
-      "category": "天氣預報",
-      "title": "嘉義市天氣｜多雲",
-      "summary": "氣溫 20～26°C，降雨機率 20%。",
-      "cities": [
-        "嘉義市"
-      ],
-      "district": "",
-      "starts_at": "2026-11-28T12:00:00+08:00",
-      "ends_at": "2026-11-28T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-ed1b4c8530008e926b1441ae",
-      "category": "天氣預報",
-      "title": "嘉義縣天氣｜多雲",
-      "summary": "氣溫 20～25°C，降雨機率 20%。",
-      "cities": [
-        "嘉義縣"
-      ],
-      "district": "",
-      "starts_at": "2026-11-28T12:00:00+08:00",
-      "ends_at": "2026-11-28T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-0911c23c2dcf3cbdbf9526d2",
-      "category": "天氣預報",
-      "title": "宜蘭縣天氣｜多雲時晴",
-      "summary": "氣溫 15～19°C，降雨機率 10%。",
-      "cities": [
-        "宜蘭縣"
-      ],
-      "district": "",
-      "starts_at": "2026-11-28T18:00:00+08:00",
-      "ends_at": "2026-11-29T06:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-1a37670de09e3a6cb39a368a",
-      "category": "天氣預報",
-      "title": "金門縣天氣｜晴時多雲",
-      "summary": "氣溫 17～19°C，降雨機率 0%。",
-      "cities": [
-        "金門縣"
-      ],
-      "district": "",
-      "starts_at": "2026-11-28T18:00:00+08:00",
-      "ends_at": "2026-11-29T06:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-2715a55a9493a6a88d6af56e",
-      "category": "天氣預報",
-      "title": "新竹縣天氣｜多雲時晴",
-      "summary": "氣溫 16～19°C，降雨機率 0%。",
-      "cities": [
-        "新竹縣"
-      ],
-      "district": "",
-      "starts_at": "2026-11-28T18:00:00+08:00",
-      "ends_at": "2026-11-29T06:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-3338d276da6e73da7628eb08",
-      "category": "天氣預報",
-      "title": "苗栗縣天氣｜晴時多雲",
-      "summary": "氣溫 14～18°C，降雨機率 0%。",
-      "cities": [
-        "苗栗縣"
-      ],
-      "district": "",
-      "starts_at": "2026-11-28T18:00:00+08:00",
-      "ends_at": "2026-11-29T06:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-37bdd834b63642326e230c82",
-      "category": "天氣預報",
-      "title": "嘉義縣天氣｜多雲時晴",
-      "summary": "氣溫 14～20°C，降雨機率 20%。",
-      "cities": [
-        "嘉義縣"
-      ],
-      "district": "",
-      "starts_at": "2026-11-28T18:00:00+08:00",
-      "ends_at": "2026-11-29T06:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-3db07c846cbeaf50510db531",
-      "category": "天氣預報",
-      "title": "臺中市天氣｜晴時多雲",
-      "summary": "氣溫 16～21°C，降雨機率 0%。",
-      "cities": [
-        "臺中市"
-      ],
-      "district": "",
-      "starts_at": "2026-11-28T18:00:00+08:00",
-      "ends_at": "2026-11-29T06:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-4525de516c57e46c739cfd4e",
-      "category": "天氣預報",
-      "title": "南投縣天氣｜晴時多雲",
-      "summary": "氣溫 15～21°C，降雨機率 0%。",
-      "cities": [
-        "南投縣"
-      ],
-      "district": "",
-      "starts_at": "2026-11-28T18:00:00+08:00",
-      "ends_at": "2026-11-29T06:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-45a46f36a19cecf7be603b7d",
-      "category": "天氣預報",
-      "title": "澎湖縣天氣｜晴時多雲",
-      "summary": "氣溫 20～21°C，降雨機率 0%。",
-      "cities": [
-        "澎湖縣"
-      ],
-      "district": "",
-      "starts_at": "2026-11-28T18:00:00+08:00",
-      "ends_at": "2026-11-29T06:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-47c711ee6dac046f12270dd1",
-      "category": "天氣預報",
-      "title": "新竹市天氣｜多雲時晴",
-      "summary": "氣溫 16～19°C，降雨機率 0%。",
-      "cities": [
-        "新竹市"
-      ],
-      "district": "",
-      "starts_at": "2026-11-28T18:00:00+08:00",
-      "ends_at": "2026-11-29T06:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-4b5a2e54051082122c3e34ca",
-      "category": "天氣預報",
-      "title": "花蓮縣天氣｜晴時多雲",
-      "summary": "氣溫 17～20°C，降雨機率 20%。",
-      "cities": [
-        "花蓮縣"
-      ],
-      "district": "",
-      "starts_at": "2026-11-28T18:00:00+08:00",
-      "ends_at": "2026-11-29T06:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-7178f0145d70a6d87790606b",
-      "category": "天氣預報",
-      "title": "臺南市天氣｜多雲時晴",
-      "summary": "氣溫 17～22°C，降雨機率 20%。",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2026-11-28T18:00:00+08:00",
-      "ends_at": "2026-11-29T06:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-71f9e94cb008cde28b83be89",
-      "category": "天氣預報",
-      "title": "基隆市天氣｜多雲時晴",
-      "summary": "氣溫 18～20°C，降雨機率 10%。",
-      "cities": [
-        "基隆市"
-      ],
-      "district": "",
-      "starts_at": "2026-11-28T18:00:00+08:00",
-      "ends_at": "2026-11-29T06:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-803604fe1b6b62aed92f19c9",
-      "category": "天氣預報",
-      "title": "雲林縣天氣｜晴時多雲",
-      "summary": "氣溫 15～20°C，降雨機率 0%。",
-      "cities": [
-        "雲林縣"
-      ],
-      "district": "",
-      "starts_at": "2026-11-28T18:00:00+08:00",
-      "ends_at": "2026-11-29T06:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-813978bf26c0440b20ba95a3",
-      "category": "天氣預報",
-      "title": "臺東縣天氣｜陰時多雲",
-      "summary": "氣溫 18～20°C，降雨機率 20%。",
-      "cities": [
-        "臺東縣"
-      ],
-      "district": "",
-      "starts_at": "2026-11-28T18:00:00+08:00",
-      "ends_at": "2026-11-29T06:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-8b8f65439348fb0b47ea096e",
-      "category": "天氣預報",
-      "title": "臺北市天氣｜多雲時晴",
-      "summary": "氣溫 17～19°C，降雨機率 10%。",
-      "cities": [
-        "臺北市"
-      ],
-      "district": "",
-      "starts_at": "2026-11-28T18:00:00+08:00",
-      "ends_at": "2026-11-29T06:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-8bc63d65922e1525cd1d4625",
-      "category": "天氣預報",
-      "title": "高雄市天氣｜多雲",
-      "summary": "氣溫 20～25°C，降雨機率 20%。",
-      "cities": [
-        "高雄市"
-      ],
-      "district": "",
-      "starts_at": "2026-11-28T18:00:00+08:00",
-      "ends_at": "2026-11-29T06:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-b06b8ac0161ee00172c5ae8d",
-      "category": "天氣預報",
-      "title": "彰化縣天氣｜晴時多雲",
-      "summary": "氣溫 16～20°C，降雨機率 0%。",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2026-11-28T18:00:00+08:00",
-      "ends_at": "2026-11-29T06:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-b6a66a50e4bdb6b43250e302",
-      "category": "天氣預報",
-      "title": "新北市天氣｜多雲時晴",
-      "summary": "氣溫 17～19°C，降雨機率 10%。",
-      "cities": [
-        "新北市"
-      ],
-      "district": "",
-      "starts_at": "2026-11-28T18:00:00+08:00",
-      "ends_at": "2026-11-29T06:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-b810654ec73790d68bc4398d",
-      "category": "天氣預報",
-      "title": "連江縣天氣｜晴時多雲",
-      "summary": "氣溫 16～18°C，降雨機率 0%。",
-      "cities": [
-        "連江縣"
-      ],
-      "district": "",
-      "starts_at": "2026-11-28T18:00:00+08:00",
-      "ends_at": "2026-11-29T06:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-c4c50940a5bbbb88ef40616c",
-      "category": "天氣預報",
-      "title": "屏東縣天氣｜多雲",
-      "summary": "氣溫 19～23°C，降雨機率 20%。",
-      "cities": [
-        "屏東縣"
-      ],
-      "district": "",
-      "starts_at": "2026-11-28T18:00:00+08:00",
-      "ends_at": "2026-11-29T06:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-df14557fedd369ed7d1790cd",
-      "category": "天氣預報",
-      "title": "桃園市天氣｜多雲時晴",
-      "summary": "氣溫 16～19°C，降雨機率 0%。",
-      "cities": [
-        "桃園市"
-      ],
-      "district": "",
-      "starts_at": "2026-11-28T18:00:00+08:00",
-      "ends_at": "2026-11-29T06:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-ee3c7f45c3ad01c56fd939f7",
-      "category": "天氣預報",
-      "title": "嘉義市天氣｜多雲時晴",
-      "summary": "氣溫 15～20°C，降雨機率 20%。",
-      "cities": [
-        "嘉義市"
-      ],
-      "district": "",
-      "starts_at": "2026-11-28T18:00:00+08:00",
-      "ends_at": "2026-11-29T06:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "power-b950911038eba4adf5ba5dd5",
-      "category": "預定停電",
-      "title": "預定停電｜台電基隆區營業處",
-      "summary": "停電範圍：新北市汐止區新台五路一段；工作內容：遷移工程；查詢電話：1911",
-      "cities": [
-        "新北市"
-      ],
-      "district": "",
-      "starts_at": "2026-11-29T00:00:00+08:00",
-      "ends_at": "2026-11-29T06:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-3e2027e01f43852a04d593b8",
-      "category": "預定停電",
-      "title": "預定停電｜台電基隆區營業處",
-      "summary": "停電範圍：新北市汐止區康寧街；工作內容：遷移工程；查詢電話：1911",
-      "cities": [
-        "新北市"
-      ],
-      "district": "",
-      "starts_at": "2026-11-29T04:00:00+08:00",
-      "ends_at": "2026-11-29T06:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "weather-00aa74821158e00110c26544",
-      "category": "天氣預報",
-      "title": "臺中市天氣｜晴時多雲",
-      "summary": "氣溫 16～26°C，降雨機率 0%。",
-      "cities": [
-        "臺中市"
-      ],
-      "district": "",
-      "starts_at": "2026-11-29T06:00:00+08:00",
-      "ends_at": "2026-11-29T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-04ddb810b25424889eb77942",
-      "category": "天氣預報",
-      "title": "新竹縣天氣｜晴時多雲",
-      "summary": "氣溫 16～23°C，降雨機率 0%。",
-      "cities": [
-        "新竹縣"
-      ],
-      "district": "",
-      "starts_at": "2026-11-29T06:00:00+08:00",
-      "ends_at": "2026-11-29T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-21c04e095cc1b239f46c2c2f",
-      "category": "天氣預報",
-      "title": "基隆市天氣｜晴時多雲",
-      "summary": "氣溫 18～20°C，降雨機率 10%。",
-      "cities": [
-        "基隆市"
-      ],
-      "district": "",
-      "starts_at": "2026-11-29T06:00:00+08:00",
-      "ends_at": "2026-11-29T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-26e841c98ede70bc7683ae8c",
-      "category": "天氣預報",
-      "title": "屏東縣天氣｜晴時多雲",
-      "summary": "氣溫 19～27°C，降雨機率 10%。",
-      "cities": [
-        "屏東縣"
-      ],
-      "district": "",
-      "starts_at": "2026-11-29T06:00:00+08:00",
-      "ends_at": "2026-11-29T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-39fe25412fa0e95f4a492dd0",
-      "category": "天氣預報",
-      "title": "桃園市天氣｜晴時多雲",
-      "summary": "氣溫 16～22°C，降雨機率 0%。",
-      "cities": [
-        "桃園市"
-      ],
-      "district": "",
-      "starts_at": "2026-11-29T06:00:00+08:00",
-      "ends_at": "2026-11-29T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-44bfd9fa8bf51d7031f5597c",
-      "category": "天氣預報",
-      "title": "新竹市天氣｜晴時多雲",
-      "summary": "氣溫 16～23°C，降雨機率 0%。",
-      "cities": [
-        "新竹市"
-      ],
-      "district": "",
-      "starts_at": "2026-11-29T06:00:00+08:00",
-      "ends_at": "2026-11-29T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-50fa4a744d57f48cfa8529d9",
-      "category": "天氣預報",
-      "title": "彰化縣天氣｜晴時多雲",
-      "summary": "氣溫 16～26°C，降雨機率 0%。",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2026-11-29T06:00:00+08:00",
-      "ends_at": "2026-11-29T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-52197c4a2f6679a47532ef76",
-      "category": "天氣預報",
-      "title": "南投縣天氣｜晴時多雲",
-      "summary": "氣溫 15～26°C，降雨機率 0%。",
-      "cities": [
-        "南投縣"
-      ],
-      "district": "",
-      "starts_at": "2026-11-29T06:00:00+08:00",
-      "ends_at": "2026-11-29T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-55ceaafce619a2ed95151f5e",
-      "category": "天氣預報",
-      "title": "澎湖縣天氣｜晴時多雲",
-      "summary": "氣溫 20～23°C，降雨機率 0%。",
-      "cities": [
-        "澎湖縣"
-      ],
-      "district": "",
-      "starts_at": "2026-11-29T06:00:00+08:00",
-      "ends_at": "2026-11-29T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-59a5e7fefc153f1030e56a4b",
-      "category": "天氣預報",
-      "title": "臺南市天氣｜晴時多雲",
-      "summary": "氣溫 17～25°C，降雨機率 10%。",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2026-11-29T06:00:00+08:00",
-      "ends_at": "2026-11-29T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-6bae56246c8ae1e5284f344e",
-      "category": "天氣預報",
-      "title": "金門縣天氣｜晴時多雲",
-      "summary": "氣溫 16～20°C，降雨機率 0%。",
-      "cities": [
-        "金門縣"
-      ],
-      "district": "",
-      "starts_at": "2026-11-29T06:00:00+08:00",
-      "ends_at": "2026-11-29T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-72206af328b74491f891711b",
-      "category": "天氣預報",
-      "title": "宜蘭縣天氣｜陰時多雲",
-      "summary": "氣溫 15～21°C，降雨機率 10%。",
-      "cities": [
-        "宜蘭縣"
-      ],
-      "district": "",
-      "starts_at": "2026-11-29T06:00:00+08:00",
-      "ends_at": "2026-11-29T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-938836d96b4523f92f0d24d9",
-      "category": "天氣預報",
-      "title": "新北市天氣｜晴時多雲",
-      "summary": "氣溫 17～22°C，降雨機率 10%。",
-      "cities": [
-        "新北市"
-      ],
-      "district": "",
-      "starts_at": "2026-11-29T06:00:00+08:00",
-      "ends_at": "2026-11-29T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-9c0fe14cca459fa7d375803f",
-      "category": "天氣預報",
-      "title": "花蓮縣天氣｜晴時多雲",
-      "summary": "氣溫 17～21°C，降雨機率 10%。",
-      "cities": [
-        "花蓮縣"
-      ],
-      "district": "",
-      "starts_at": "2026-11-29T06:00:00+08:00",
-      "ends_at": "2026-11-29T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-a75650e4ad2f210cc5aff464",
-      "category": "天氣預報",
-      "title": "高雄市天氣｜晴時多雲",
-      "summary": "氣溫 20～27°C，降雨機率 10%。",
-      "cities": [
-        "高雄市"
-      ],
-      "district": "",
-      "starts_at": "2026-11-29T06:00:00+08:00",
-      "ends_at": "2026-11-29T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-abb962b100daca9218fcf978",
-      "category": "天氣預報",
-      "title": "臺東縣天氣｜多雲時晴",
-      "summary": "氣溫 18～23°C，降雨機率 10%。",
-      "cities": [
-        "臺東縣"
-      ],
-      "district": "",
-      "starts_at": "2026-11-29T06:00:00+08:00",
-      "ends_at": "2026-11-29T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-adc6411bc743656fdb82b6c8",
-      "category": "天氣預報",
-      "title": "嘉義市天氣｜晴時多雲",
-      "summary": "氣溫 15～26°C，降雨機率 10%。",
-      "cities": [
-        "嘉義市"
-      ],
-      "district": "",
-      "starts_at": "2026-11-29T06:00:00+08:00",
-      "ends_at": "2026-11-29T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-b25569be58d84076f190de9c",
-      "category": "天氣預報",
-      "title": "連江縣天氣｜晴時多雲",
-      "summary": "氣溫 16～18°C，降雨機率 0%。",
-      "cities": [
-        "連江縣"
-      ],
-      "district": "",
-      "starts_at": "2026-11-29T06:00:00+08:00",
-      "ends_at": "2026-11-29T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-c966500d62fe4972be61bf45",
-      "category": "天氣預報",
-      "title": "臺北市天氣｜晴時多雲",
-      "summary": "氣溫 17～22°C，降雨機率 10%。",
-      "cities": [
-        "臺北市"
-      ],
-      "district": "",
-      "starts_at": "2026-11-29T06:00:00+08:00",
-      "ends_at": "2026-11-29T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-d2e7281a948cd54bac7a3cdf",
-      "category": "天氣預報",
-      "title": "苗栗縣天氣｜晴時多雲",
-      "summary": "氣溫 14～24°C，降雨機率 0%。",
-      "cities": [
-        "苗栗縣"
-      ],
-      "district": "",
-      "starts_at": "2026-11-29T06:00:00+08:00",
-      "ends_at": "2026-11-29T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-d4dfef83f3b09ff98c7674cb",
-      "category": "天氣預報",
-      "title": "雲林縣天氣｜晴時多雲",
-      "summary": "氣溫 15～26°C，降雨機率 0%。",
-      "cities": [
-        "雲林縣"
-      ],
-      "district": "",
-      "starts_at": "2026-11-29T06:00:00+08:00",
-      "ends_at": "2026-11-29T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-e2a1f56780c60832d1979028",
-      "category": "天氣預報",
-      "title": "嘉義縣天氣｜晴時多雲",
-      "summary": "氣溫 14～26°C，降雨機率 10%。",
-      "cities": [
-        "嘉義縣"
-      ],
-      "district": "",
-      "starts_at": "2026-11-29T06:00:00+08:00",
-      "ends_at": "2026-11-29T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "power-45d353ac23099f30c5848fb1",
-      "category": "預定停電",
-      "title": "預定停電｜台電屏東區營業處",
-      "summary": "停電範圍：屏東縣新園鄉鹽龍段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "屏東縣"
-      ],
-      "district": "",
-      "starts_at": "2026-11-29T08:00:00+08:00",
-      "ends_at": "2026-11-29T11:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-678fccca9072e8a563accdd6",
-      "category": "預定停電",
-      "title": "預定停電｜台電屏東區營業處",
-      "summary": "停電範圍：屏東縣新園鄉烏龍段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "屏東縣"
-      ],
-      "district": "",
-      "starts_at": "2026-11-29T08:00:00+08:00",
-      "ends_at": "2026-11-29T11:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-d56381b39e1048141291385a",
-      "category": "預定停電",
-      "title": "預定停電｜台電屏東區營業處",
-      "summary": "停電範圍：屏東縣新園鄉南龍村；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "屏東縣"
-      ],
-      "district": "",
-      "starts_at": "2026-11-29T08:00:00+08:00",
-      "ends_at": "2026-11-29T11:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-15a88fc17eb9d864c3ac97d4",
-      "category": "預定停電",
-      "title": "預定停電｜台電屏東區營業處",
-      "summary": "停電範圍：屏東縣長治鄉崙上村中興路；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "屏東縣"
-      ],
-      "district": "",
-      "starts_at": "2026-11-29T08:30:00+08:00",
-      "ends_at": "2026-11-29T11:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
     {
       "id": "power-2a9d4bea853f91e34145b66c",
       "category": "預定停電",
@@ -1047,90 +12,6 @@
       "district": "",
       "starts_at": "2026-11-29T08:30:00+08:00",
       "ends_at": "2026-11-29T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-2dcb7d30fb464edc4a44d6c2",
-      "category": "預定停電",
-      "title": "預定停電｜台電高雄區營業處",
-      "summary": "停電範圍：高雄市苓雅區和平一路；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "高雄市"
-      ],
-      "district": "",
-      "starts_at": "2026-11-29T08:30:00+08:00",
-      "ends_at": "2026-11-29T09:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-516027c3cd91d6dd6d6d41f1",
-      "category": "預定停電",
-      "title": "預定停電｜台電苗栗區營業處",
-      "summary": "停電範圍：台中市大甲區日南里；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "臺中市"
-      ],
-      "district": "",
-      "starts_at": "2026-11-29T08:30:00+08:00",
-      "ends_at": "2026-11-29T10:40:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-531bdf40e9fe6ce0acb69a4b",
-      "category": "預定停電",
-      "title": "預定停電｜台電高雄區營業處",
-      "summary": "停電範圍：高雄市新興區中東街；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "高雄市"
-      ],
-      "district": "",
-      "starts_at": "2026-11-29T08:30:00+08:00",
-      "ends_at": "2026-11-29T09:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-53b2e00cf10f6ed58215c853",
-      "category": "預定停電",
-      "title": "預定停電｜台電屏東區營業處",
-      "summary": "停電範圍：屏東縣屏東市廣東路；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "屏東縣"
-      ],
-      "district": "",
-      "starts_at": "2026-11-29T08:30:00+08:00",
-      "ends_at": "2026-11-29T09:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-7b3cf012027f62415ce4c407",
-      "category": "預定停電",
-      "title": "預定停電｜台電屏東區營業處",
-      "summary": "停電範圍：屏東縣屏東市公裕街；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "屏東縣"
-      ],
-      "district": "",
-      "starts_at": "2026-11-29T08:30:00+08:00",
-      "ends_at": "2026-11-29T09:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-8fddf9b5b6822207e96360c0",
-      "category": "預定停電",
-      "title": "預定停電｜台電高雄區營業處",
-      "summary": "停電範圍：高雄市新興區尚義街；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "高雄市"
-      ],
-      "district": "",
-      "starts_at": "2026-11-29T08:30:00+08:00",
-      "ends_at": "2026-11-29T09:30:00+08:00",
       "source": "台灣電力公司",
       "url": "https://data.gov.tw/dataset/26144"
     },
@@ -1149,104 +30,6 @@
       "url": "https://data.gov.tw/dataset/26144"
     },
     {
-      "id": "power-9889748a903bf5d30ec2251a",
-      "category": "預定停電",
-      "title": "預定停電｜台電屏東區營業處",
-      "summary": "停電範圍：屏東縣長治鄉德榮段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "屏東縣"
-      ],
-      "district": "",
-      "starts_at": "2026-11-29T08:30:00+08:00",
-      "ends_at": "2026-11-29T11:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-9895703aacf9c08d323f9c25",
-      "category": "預定停電",
-      "title": "預定停電｜台電苗栗區營業處",
-      "summary": "停電範圍：台中市大甲區青年路；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "臺中市"
-      ],
-      "district": "",
-      "starts_at": "2026-11-29T08:30:00+08:00",
-      "ends_at": "2026-11-29T10:40:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-a34b793dd3e74326e7fa2f84",
-      "category": "預定停電",
-      "title": "預定停電｜台電苗栗區營業處",
-      "summary": "停電範圍：台中市大甲區日南里幼六路；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "臺中市"
-      ],
-      "district": "",
-      "starts_at": "2026-11-29T08:30:00+08:00",
-      "ends_at": "2026-11-29T10:40:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-b73fa9adc1c2977424dcb337",
-      "category": "預定停電",
-      "title": "預定停電｜台電屏東區營業處",
-      "summary": "停電範圍：屏東縣長治鄉崙上村光華巷；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "屏東縣"
-      ],
-      "district": "",
-      "starts_at": "2026-11-29T08:30:00+08:00",
-      "ends_at": "2026-11-29T11:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-c2d16744311ad84ab1b765d1",
-      "category": "預定停電",
-      "title": "預定停電｜台電屏東區營業處",
-      "summary": "停電範圍：屏東縣長治鄉德協段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "屏東縣"
-      ],
-      "district": "",
-      "starts_at": "2026-11-29T08:30:00+08:00",
-      "ends_at": "2026-11-29T11:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-ce180c522d88d2d81eb15b27",
-      "category": "預定停電",
-      "title": "預定停電｜台電高雄區營業處",
-      "summary": "停電範圍：高雄市新興區七賢一路；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "高雄市"
-      ],
-      "district": "",
-      "starts_at": "2026-11-29T08:30:00+08:00",
-      "ends_at": "2026-11-29T09:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-d1f0976b2b5c6a74f81ecd83",
-      "category": "預定停電",
-      "title": "預定停電｜台電屏東區營業處",
-      "summary": "停電範圍：屏東縣長治鄉中興路；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "屏東縣"
-      ],
-      "district": "",
-      "starts_at": "2026-11-29T08:30:00+08:00",
-      "ends_at": "2026-11-29T11:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
       "id": "power-d2d46ecb514ba790fc1862da",
       "category": "預定停電",
       "title": "預定停電｜台電苗栗區營業處",
@@ -1261,62 +44,6 @@
       "url": "https://data.gov.tw/dataset/26144"
     },
     {
-      "id": "power-d860c25d2f879f3b532e2a25",
-      "category": "預定停電",
-      "title": "預定停電｜台電高雄區營業處",
-      "summary": "停電範圍：高雄市新興區和平一路；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "高雄市"
-      ],
-      "district": "",
-      "starts_at": "2026-11-29T08:30:00+08:00",
-      "ends_at": "2026-11-29T09:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-ea83742a82792e930143fe1c",
-      "category": "預定停電",
-      "title": "預定停電｜台電屏東區營業處",
-      "summary": "停電範圍：屏東縣長治鄉崙上村；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "屏東縣"
-      ],
-      "district": "",
-      "starts_at": "2026-11-29T08:30:00+08:00",
-      "ends_at": "2026-11-29T11:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-f0d73c952054e290bf309fb9",
-      "category": "預定停電",
-      "title": "預定停電｜台電高雄區營業處",
-      "summary": "停電範圍：高雄市新興區民族二路；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "高雄市"
-      ],
-      "district": "",
-      "starts_at": "2026-11-29T08:30:00+08:00",
-      "ends_at": "2026-11-29T09:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-f50e7746028e0d2c92756856",
-      "category": "預定停電",
-      "title": "預定停電｜台電屏東區營業處",
-      "summary": "停電範圍：屏東縣長治鄉光華巷；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "屏東縣"
-      ],
-      "district": "",
-      "starts_at": "2026-11-29T08:30:00+08:00",
-      "ends_at": "2026-11-29T11:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
       "id": "power-faf2c3a72150bad0f5a325f7",
       "category": "預定停電",
       "title": "預定停電｜台電苗栗區營業處",
@@ -1327,20 +54,6 @@
       "district": "",
       "starts_at": "2026-11-29T08:30:00+08:00",
       "ends_at": "2026-11-29T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-0299b95efbc3d5fdb4620306",
-      "category": "預定停電",
-      "title": "預定停電｜台電新營區營業處",
-      "summary": "停電範圍：台南市新營區建業路；工作內容：管線遷移；查詢電話：1911",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2026-11-29T08:40:00+08:00",
-      "ends_at": "2026-11-29T10:40:00+08:00",
       "source": "台灣電力公司",
       "url": "https://data.gov.tw/dataset/26144"
     },
@@ -1555,20 +268,6 @@
       "url": "https://data.gov.tw/dataset/26144"
     },
     {
-      "id": "power-bfa60b2d1fd31e1124da9904",
-      "category": "預定停電",
-      "title": "預定停電｜台電台中區營業處",
-      "summary": "停電範圍：台中市西屯區中清路三段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "臺中市"
-      ],
-      "district": "",
-      "starts_at": "2026-11-29T09:00:00+08:00",
-      "ends_at": "2026-11-29T11:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
       "id": "power-d2e2d5c711d617cae3807436",
       "category": "預定停電",
       "title": "預定停電｜台電高雄區營業處",
@@ -1611,20 +310,6 @@
       "url": "https://data.gov.tw/dataset/26144"
     },
     {
-      "id": "power-d5915123cf317f2d7747f6ed",
-      "category": "預定停電",
-      "title": "預定停電｜台電台北北區營業處",
-      "summary": "停電範圍：台北市北投區裕民二路；工作內容：管線遷移；查詢電話：1911",
-      "cities": [
-        "臺北市"
-      ],
-      "district": "",
-      "starts_at": "2026-11-29T09:00:00+08:00",
-      "ends_at": "2026-11-29T10:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
       "id": "power-e2d321e995630e1952d5ab1a",
       "category": "預定停電",
       "title": "預定停電｜台電高雄區營業處",
@@ -1639,158 +324,348 @@
       "url": "https://data.gov.tw/dataset/26144"
     },
     {
-      "id": "power-062a5cb4291b6bd722d3712f",
-      "category": "預定停電",
-      "title": "預定停電｜台電台中區營業處",
-      "summary": "停電範圍：台中市豐原區三和路；工作內容：管線遷移工程；查詢電話：1911",
+      "id": "alert-628e424c9018d2d0c095a7c4",
+      "category": "天氣警示",
+      "title": "陸上強風特報(黃色燈號)",
+      "summary": "東北風明顯偏強，今(29)日上午至明(30)日晚上屏東縣局部地區有平均風9級以上或陣風11級以上發生的機率(橙色燈號)，桃園市、臺東縣(含蘭嶼、綠島)、澎湖縣局部地區有平均風6級以上或陣風8級以上發生的機率(黃色燈號)，請注意防範。",
       "cities": [
-        "臺中市"
+        "桃園市",
+        "屏東縣",
+        "臺東縣",
+        "澎湖縣"
       ],
       "district": "",
-      "starts_at": "2026-11-29T09:30:00+08:00",
-      "ends_at": "2026-11-29T10:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
+      "starts_at": "2026-11-29T10:31:00+08:00",
+      "ends_at": "2026-11-30T23:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/",
+      "api_id": "W-C0033-006"
     },
     {
-      "id": "power-08edf4e5f13968d3e718ae0f",
-      "category": "預定停電",
-      "title": "預定停電｜台電台中區營業處",
-      "summary": "停電範圍：台中市潭子區摘星段；工作內容：管線遷移工程；查詢電話：1911",
+      "id": "alert-632a2942262fa29d7504795d",
+      "category": "天氣警示",
+      "title": "陸上強風特報(橙色燈號)",
+      "summary": "東北風明顯偏強，今(29)日上午至明(30)日晚上屏東縣局部地區有平均風9級以上或陣風11級以上發生的機率(橙色燈號)，桃園市、臺東縣(含蘭嶼、綠島)、澎湖縣局部地區有平均風6級以上或陣風8級以上發生的機率(黃色燈號)，請注意防範。",
       "cities": [
-        "臺中市"
+        "桃園市",
+        "屏東縣",
+        "臺東縣",
+        "澎湖縣"
       ],
       "district": "",
-      "starts_at": "2026-11-29T09:30:00+08:00",
-      "ends_at": "2026-11-29T10:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
+      "starts_at": "2026-11-29T10:31:00+08:00",
+      "ends_at": "2026-11-30T23:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/",
+      "api_id": "W-C0033-006"
     },
     {
-      "id": "power-16bd841da3a303b49f6b0f76",
-      "category": "預定停電",
-      "title": "預定停電｜台電台中區營業處",
-      "summary": "停電範圍：台中市豐原區車路墘段溝子墘小段；工作內容：管線遷移工程；查詢電話：1911",
+      "id": "weather-0ef673ac3766ad6db0e5abf4",
+      "category": "天氣預報",
+      "title": "苗栗縣天氣｜晴時多雲",
+      "summary": "氣溫 18～25°C，降雨機率 0%。",
       "cities": [
-        "臺中市"
+        "苗栗縣"
       ],
       "district": "",
-      "starts_at": "2026-11-29T09:30:00+08:00",
-      "ends_at": "2026-11-29T10:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
+      "starts_at": "2026-11-29T12:00:00+08:00",
+      "ends_at": "2026-11-29T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
     },
     {
-      "id": "power-4943f93c15cc6d6c86560aa0",
-      "category": "預定停電",
-      "title": "預定停電｜台電台中區營業處",
-      "summary": "停電範圍：台中市潭子區潭富段；工作內容：管線遷移工程；查詢電話：1911",
+      "id": "weather-106a26f1052fe6c1fc7ef76d",
+      "category": "天氣預報",
+      "title": "金門縣天氣｜晴時多雲",
+      "summary": "氣溫 17～21°C，降雨機率 0%。",
       "cities": [
-        "臺中市"
+        "金門縣"
       ],
       "district": "",
-      "starts_at": "2026-11-29T09:30:00+08:00",
-      "ends_at": "2026-11-29T10:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
+      "starts_at": "2026-11-29T12:00:00+08:00",
+      "ends_at": "2026-11-29T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
     },
     {
-      "id": "power-516bb43352ecb70c8ed7f87e",
-      "category": "預定停電",
-      "title": "預定停電｜台電台中區營業處",
-      "summary": "停電範圍：台中市潭子區潭富路二段；工作內容：管線遷移工程；查詢電話：1911",
+      "id": "weather-15d64f9d03223add7de8b5fc",
+      "category": "天氣預報",
+      "title": "臺北市天氣｜晴時多雲",
+      "summary": "氣溫 19～22°C，降雨機率 10%。",
       "cities": [
-        "臺中市"
+        "臺北市"
       ],
       "district": "",
-      "starts_at": "2026-11-29T09:30:00+08:00",
-      "ends_at": "2026-11-29T10:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
+      "starts_at": "2026-11-29T12:00:00+08:00",
+      "ends_at": "2026-11-29T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
     },
     {
-      "id": "power-57ae4d16818cf09831f50ab5",
-      "category": "預定停電",
-      "title": "預定停電｜台電台中區營業處",
-      "summary": "停電範圍：台中市潭子區潭富路一段；工作內容：管線遷移工程；查詢電話：1911",
+      "id": "weather-1c2b74495c2a063cdca591e1",
+      "category": "天氣預報",
+      "title": "宜蘭縣天氣｜陰天",
+      "summary": "氣溫 18～21°C，降雨機率 10%。",
       "cities": [
-        "臺中市"
+        "宜蘭縣"
       ],
       "district": "",
-      "starts_at": "2026-11-29T09:30:00+08:00",
-      "ends_at": "2026-11-29T10:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
+      "starts_at": "2026-11-29T12:00:00+08:00",
+      "ends_at": "2026-11-29T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
     },
     {
-      "id": "power-593d37c6a9217f82ccc52a5b",
-      "category": "預定停電",
-      "title": "預定停電｜台電台中區營業處",
-      "summary": "停電範圍：台中市潭子區弘勇街；工作內容：管線遷移工程；查詢電話：1911",
+      "id": "weather-226e8c8fd2ab30c1a1a79c4c",
+      "category": "天氣預報",
+      "title": "臺南市天氣｜晴時多雲",
+      "summary": "氣溫 23～25°C，降雨機率 10%。",
       "cities": [
-        "臺中市"
+        "臺南市"
       ],
       "district": "",
-      "starts_at": "2026-11-29T09:30:00+08:00",
-      "ends_at": "2026-11-29T10:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
+      "starts_at": "2026-11-29T12:00:00+08:00",
+      "ends_at": "2026-11-29T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
     },
     {
-      "id": "power-89730f2462f71c473aecba3e",
-      "category": "預定停電",
-      "title": "預定停電｜台電台中區營業處",
-      "summary": "停電範圍：台中市潭子區中山路三段；工作內容：管線遷移工程；查詢電話：1911",
+      "id": "weather-2455d568e42c4ed3fcd2ca7f",
+      "category": "天氣預報",
+      "title": "澎湖縣天氣｜晴時多雲",
+      "summary": "氣溫 21～23°C，降雨機率 0%。",
       "cities": [
-        "臺中市"
+        "澎湖縣"
       ],
       "district": "",
-      "starts_at": "2026-11-29T09:30:00+08:00",
-      "ends_at": "2026-11-29T10:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
+      "starts_at": "2026-11-29T12:00:00+08:00",
+      "ends_at": "2026-11-29T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
     },
     {
-      "id": "power-902a1e9be895746bd08ee83e",
-      "category": "預定停電",
-      "title": "預定停電｜台電台中區營業處",
-      "summary": "停電範圍：台中市潭子區雅潭路二段；工作內容：管線遷移工程；查詢電話：1911",
+      "id": "weather-27ffe12e430942d79c2d0dfe",
+      "category": "天氣預報",
+      "title": "嘉義縣天氣｜晴時多雲",
+      "summary": "氣溫 21～26°C，降雨機率 10%。",
       "cities": [
-        "臺中市"
+        "嘉義縣"
       ],
       "district": "",
-      "starts_at": "2026-11-29T09:30:00+08:00",
-      "ends_at": "2026-11-29T10:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
+      "starts_at": "2026-11-29T12:00:00+08:00",
+      "ends_at": "2026-11-29T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
     },
     {
-      "id": "power-99ef9cf54b768c80bd8f553c",
-      "category": "預定停電",
-      "title": "預定停電｜台電台中區營業處",
-      "summary": "停電範圍：台中市豐原區車路墘段；工作內容：管線遷移工程；查詢電話：1911",
+      "id": "weather-2a81ce20822af5b41999c53b",
+      "category": "天氣預報",
+      "title": "桃園市天氣｜晴時多雲",
+      "summary": "氣溫 17～22°C，降雨機率 0%。",
       "cities": [
-        "臺中市"
+        "桃園市"
       ],
       "district": "",
-      "starts_at": "2026-11-29T09:30:00+08:00",
-      "ends_at": "2026-11-29T10:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
+      "starts_at": "2026-11-29T12:00:00+08:00",
+      "ends_at": "2026-11-29T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
     },
     {
-      "id": "power-f05ee60a701dbfc2f72d2f9a",
-      "category": "預定停電",
-      "title": "預定停電｜台電台中區營業處",
-      "summary": "停電範圍：台中市潭子區大埔厝段；工作內容：管線遷移工程；查詢電話：1911",
+      "id": "weather-30ec1ff51189cc75749b5366",
+      "category": "天氣預報",
+      "title": "連江縣天氣｜晴時多雲",
+      "summary": "氣溫 16～18°C，降雨機率 0%。",
+      "cities": [
+        "連江縣"
+      ],
+      "district": "",
+      "starts_at": "2026-11-29T12:00:00+08:00",
+      "ends_at": "2026-11-29T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-414d7536706867e07e08d339",
+      "category": "天氣預報",
+      "title": "新北市天氣｜晴時多雲",
+      "summary": "氣溫 18～22°C，降雨機率 10%。",
+      "cities": [
+        "新北市"
+      ],
+      "district": "",
+      "starts_at": "2026-11-29T12:00:00+08:00",
+      "ends_at": "2026-11-29T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-488c1c300fc97d7471ac79d5",
+      "category": "天氣預報",
+      "title": "花蓮縣天氣｜多雲時陰",
+      "summary": "氣溫 19～22°C，降雨機率 10%。",
+      "cities": [
+        "花蓮縣"
+      ],
+      "district": "",
+      "starts_at": "2026-11-29T12:00:00+08:00",
+      "ends_at": "2026-11-29T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-75cbc47ea2b533137aeb756a",
+      "category": "天氣預報",
+      "title": "高雄市天氣｜多雲時陰",
+      "summary": "氣溫 25～27°C，降雨機率 10%。",
+      "cities": [
+        "高雄市"
+      ],
+      "district": "",
+      "starts_at": "2026-11-29T12:00:00+08:00",
+      "ends_at": "2026-11-29T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-7b022c85df30b7c6ca86882f",
+      "category": "天氣預報",
+      "title": "嘉義市天氣｜晴時多雲",
+      "summary": "氣溫 22～27°C，降雨機率 10%。",
+      "cities": [
+        "嘉義市"
+      ],
+      "district": "",
+      "starts_at": "2026-11-29T12:00:00+08:00",
+      "ends_at": "2026-11-29T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-8e511e8be0d150e9594e99b8",
+      "category": "天氣預報",
+      "title": "雲林縣天氣｜晴時多雲",
+      "summary": "氣溫 22～27°C，降雨機率 0%。",
+      "cities": [
+        "雲林縣"
+      ],
+      "district": "",
+      "starts_at": "2026-11-29T12:00:00+08:00",
+      "ends_at": "2026-11-29T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-8f80e2a8181e832987a9e75d",
+      "category": "天氣預報",
+      "title": "基隆市天氣｜多雲",
+      "summary": "氣溫 19～20°C，降雨機率 10%。",
+      "cities": [
+        "基隆市"
+      ],
+      "district": "",
+      "starts_at": "2026-11-29T12:00:00+08:00",
+      "ends_at": "2026-11-29T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-90617b414984459e69e202c7",
+      "category": "天氣預報",
+      "title": "南投縣天氣｜晴時多雲",
+      "summary": "氣溫 22～26°C，降雨機率 0%。",
+      "cities": [
+        "南投縣"
+      ],
+      "district": "",
+      "starts_at": "2026-11-29T12:00:00+08:00",
+      "ends_at": "2026-11-29T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-aabe8cc48ce37823913152d3",
+      "category": "天氣預報",
+      "title": "臺東縣天氣｜陰天",
+      "summary": "氣溫 20～23°C，降雨機率 10%。",
+      "cities": [
+        "臺東縣"
+      ],
+      "district": "",
+      "starts_at": "2026-11-29T12:00:00+08:00",
+      "ends_at": "2026-11-29T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-c41987ed2f25651e8c331aa2",
+      "category": "天氣預報",
+      "title": "新竹市天氣｜晴時多雲",
+      "summary": "氣溫 18～23°C，降雨機率 0%。",
+      "cities": [
+        "新竹市"
+      ],
+      "district": "",
+      "starts_at": "2026-11-29T12:00:00+08:00",
+      "ends_at": "2026-11-29T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-e969c6b04d7765e9122e1a45",
+      "category": "天氣預報",
+      "title": "彰化縣天氣｜晴時多雲",
+      "summary": "氣溫 21～26°C，降雨機率 0%。",
+      "cities": [
+        "彰化縣"
+      ],
+      "district": "",
+      "starts_at": "2026-11-29T12:00:00+08:00",
+      "ends_at": "2026-11-29T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-ebb82dceeef98514403a6287",
+      "category": "天氣預報",
+      "title": "新竹縣天氣｜晴時多雲",
+      "summary": "氣溫 18～23°C，降雨機率 0%。",
+      "cities": [
+        "新竹縣"
+      ],
+      "district": "",
+      "starts_at": "2026-11-29T12:00:00+08:00",
+      "ends_at": "2026-11-29T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-fae71e1549613bf9a1186a5a",
+      "category": "天氣預報",
+      "title": "屏東縣天氣｜陰天",
+      "summary": "氣溫 24～27°C，降雨機率 10%。",
+      "cities": [
+        "屏東縣"
+      ],
+      "district": "",
+      "starts_at": "2026-11-29T12:00:00+08:00",
+      "ends_at": "2026-11-29T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-fc7ba3756a3cf18ca76e85dd",
+      "category": "天氣預報",
+      "title": "臺中市天氣｜晴時多雲",
+      "summary": "氣溫 22～27°C，降雨機率 0%。",
       "cities": [
         "臺中市"
       ],
       "district": "",
-      "starts_at": "2026-11-29T09:30:00+08:00",
-      "ends_at": "2026-11-29T10:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
+      "starts_at": "2026-11-29T12:00:00+08:00",
+      "ends_at": "2026-11-29T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
     },
     {
       "id": "power-1bbcf118aeffed43853ffece",
@@ -1945,6 +820,314 @@
       "ends_at": "2026-11-29T15:00:00+08:00",
       "source": "台灣電力公司",
       "url": "https://data.gov.tw/dataset/26144"
+    },
+    {
+      "id": "weather-07dc3328ce6d94ae31247a70",
+      "category": "天氣預報",
+      "title": "臺東縣天氣｜陰天",
+      "summary": "氣溫 18～20°C，降雨機率 10%。",
+      "cities": [
+        "臺東縣"
+      ],
+      "district": "",
+      "starts_at": "2026-11-29T18:00:00+08:00",
+      "ends_at": "2026-11-30T06:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-085fc974c21fa34bc8d46dd6",
+      "category": "天氣預報",
+      "title": "基隆市天氣｜晴時多雲",
+      "summary": "氣溫 17～19°C，降雨機率 10%。",
+      "cities": [
+        "基隆市"
+      ],
+      "district": "",
+      "starts_at": "2026-11-29T18:00:00+08:00",
+      "ends_at": "2026-11-30T06:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-0b0a6bbcca02ee27ab31c0f2",
+      "category": "天氣預報",
+      "title": "嘉義市天氣｜多雲時陰",
+      "summary": "氣溫 17～22°C，降雨機率 10%。",
+      "cities": [
+        "嘉義市"
+      ],
+      "district": "",
+      "starts_at": "2026-11-29T18:00:00+08:00",
+      "ends_at": "2026-11-30T06:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-13d2a90d4de7f897f4c608db",
+      "category": "天氣預報",
+      "title": "彰化縣天氣｜晴時多雲",
+      "summary": "氣溫 17～21°C，降雨機率 0%。",
+      "cities": [
+        "彰化縣"
+      ],
+      "district": "",
+      "starts_at": "2026-11-29T18:00:00+08:00",
+      "ends_at": "2026-11-30T06:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-1ab35a94088cbb69a9893e54",
+      "category": "天氣預報",
+      "title": "苗栗縣天氣｜晴時多雲",
+      "summary": "氣溫 14～18°C，降雨機率 0%。",
+      "cities": [
+        "苗栗縣"
+      ],
+      "district": "",
+      "starts_at": "2026-11-29T18:00:00+08:00",
+      "ends_at": "2026-11-30T06:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-28e04c8019ce15d9b0991bd5",
+      "category": "天氣預報",
+      "title": "花蓮縣天氣｜多雲時陰",
+      "summary": "氣溫 16～19°C，降雨機率 10%。",
+      "cities": [
+        "花蓮縣"
+      ],
+      "district": "",
+      "starts_at": "2026-11-29T18:00:00+08:00",
+      "ends_at": "2026-11-30T06:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-2e08d80ab11ba964a040df84",
+      "category": "天氣預報",
+      "title": "高雄市天氣｜陰天",
+      "summary": "氣溫 21～25°C，降雨機率 10%。",
+      "cities": [
+        "高雄市"
+      ],
+      "district": "",
+      "starts_at": "2026-11-29T18:00:00+08:00",
+      "ends_at": "2026-11-30T06:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-2e389ecf1a9e560245aad1ff",
+      "category": "天氣預報",
+      "title": "新北市天氣｜晴時多雲",
+      "summary": "氣溫 16～18°C，降雨機率 10%。",
+      "cities": [
+        "新北市"
+      ],
+      "district": "",
+      "starts_at": "2026-11-29T18:00:00+08:00",
+      "ends_at": "2026-11-30T06:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-3c680d79c7c1f21d77a85db7",
+      "category": "天氣預報",
+      "title": "南投縣天氣｜多雲時晴",
+      "summary": "氣溫 16～22°C，降雨機率 0%。",
+      "cities": [
+        "南投縣"
+      ],
+      "district": "",
+      "starts_at": "2026-11-29T18:00:00+08:00",
+      "ends_at": "2026-11-30T06:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-40ac480b7b3954fae7488826",
+      "category": "天氣預報",
+      "title": "新竹市天氣｜晴時多雲",
+      "summary": "氣溫 15～18°C，降雨機率 0%。",
+      "cities": [
+        "新竹市"
+      ],
+      "district": "",
+      "starts_at": "2026-11-29T18:00:00+08:00",
+      "ends_at": "2026-11-30T06:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-46d2c8d1e2660aeb203538b7",
+      "category": "天氣預報",
+      "title": "新竹縣天氣｜晴時多雲",
+      "summary": "氣溫 15～18°C，降雨機率 0%。",
+      "cities": [
+        "新竹縣"
+      ],
+      "district": "",
+      "starts_at": "2026-11-29T18:00:00+08:00",
+      "ends_at": "2026-11-30T06:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-53f4ba376450486f26ad8dfa",
+      "category": "天氣預報",
+      "title": "連江縣天氣｜晴時多雲",
+      "summary": "氣溫 15～16°C，降雨機率 0%。",
+      "cities": [
+        "連江縣"
+      ],
+      "district": "",
+      "starts_at": "2026-11-29T18:00:00+08:00",
+      "ends_at": "2026-11-30T06:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-5451e2d37c44ead5f609c820",
+      "category": "天氣預報",
+      "title": "金門縣天氣｜晴時多雲",
+      "summary": "氣溫 15～17°C，降雨機率 0%。",
+      "cities": [
+        "金門縣"
+      ],
+      "district": "",
+      "starts_at": "2026-11-29T18:00:00+08:00",
+      "ends_at": "2026-11-30T06:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-56910c9f66d9c4a5228a98f3",
+      "category": "天氣預報",
+      "title": "雲林縣天氣｜多雲",
+      "summary": "氣溫 17～22°C，降雨機率 0%。",
+      "cities": [
+        "雲林縣"
+      ],
+      "district": "",
+      "starts_at": "2026-11-29T18:00:00+08:00",
+      "ends_at": "2026-11-30T06:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-8c92700baadc85e4216477dd",
+      "category": "天氣預報",
+      "title": "臺北市天氣｜晴時多雲",
+      "summary": "氣溫 16～19°C，降雨機率 10%。",
+      "cities": [
+        "臺北市"
+      ],
+      "district": "",
+      "starts_at": "2026-11-29T18:00:00+08:00",
+      "ends_at": "2026-11-30T06:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-bb4228eb3d8c664710217690",
+      "category": "天氣預報",
+      "title": "嘉義縣天氣｜多雲",
+      "summary": "氣溫 17～21°C，降雨機率 10%。",
+      "cities": [
+        "嘉義縣"
+      ],
+      "district": "",
+      "starts_at": "2026-11-29T18:00:00+08:00",
+      "ends_at": "2026-11-30T06:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-c8c5d5b9433b53977ae3c2c1",
+      "category": "天氣預報",
+      "title": "臺中市天氣｜晴時多雲",
+      "summary": "氣溫 17～22°C，降雨機率 0%。",
+      "cities": [
+        "臺中市"
+      ],
+      "district": "",
+      "starts_at": "2026-11-29T18:00:00+08:00",
+      "ends_at": "2026-11-30T06:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-d1224f0c2820de34c5cec7db",
+      "category": "天氣預報",
+      "title": "澎湖縣天氣｜晴時多雲",
+      "summary": "氣溫 21～21°C，降雨機率 0%。",
+      "cities": [
+        "澎湖縣"
+      ],
+      "district": "",
+      "starts_at": "2026-11-29T18:00:00+08:00",
+      "ends_at": "2026-11-30T06:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-d12e15fadfd647031f469f91",
+      "category": "天氣預報",
+      "title": "臺南市天氣｜陰天",
+      "summary": "氣溫 20～23°C，降雨機率 10%。",
+      "cities": [
+        "臺南市"
+      ],
+      "district": "",
+      "starts_at": "2026-11-29T18:00:00+08:00",
+      "ends_at": "2026-11-30T06:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-d308fe930b46e9810fe50153",
+      "category": "天氣預報",
+      "title": "桃園市天氣｜晴時多雲",
+      "summary": "氣溫 15～17°C，降雨機率 0%。",
+      "cities": [
+        "桃園市"
+      ],
+      "district": "",
+      "starts_at": "2026-11-29T18:00:00+08:00",
+      "ends_at": "2026-11-30T06:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-d8a9f7561283b563d6c2a96a",
+      "category": "天氣預報",
+      "title": "宜蘭縣天氣｜多雲",
+      "summary": "氣溫 15～18°C，降雨機率 10%。",
+      "cities": [
+        "宜蘭縣"
+      ],
+      "district": "",
+      "starts_at": "2026-11-29T18:00:00+08:00",
+      "ends_at": "2026-11-30T06:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-df3d7bda820e4702f14fb524",
+      "category": "天氣預報",
+      "title": "屏東縣天氣｜陰時多雲",
+      "summary": "氣溫 19～24°C，降雨機率 10%。",
+      "cities": [
+        "屏東縣"
+      ],
+      "district": "",
+      "starts_at": "2026-11-29T18:00:00+08:00",
+      "ends_at": "2026-11-30T06:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
     },
     {
       "id": "power-0bbac52a7feb08fb8aa1599c",
@@ -2659,6 +1842,314 @@
       "ends_at": "2026-11-30T07:30:00+08:00",
       "source": "台灣電力公司",
       "url": "https://data.gov.tw/dataset/26144"
+    },
+    {
+      "id": "weather-03c8b3d14eaa3ad5f3eccca6",
+      "category": "天氣預報",
+      "title": "基隆市天氣｜晴時多雲",
+      "summary": "氣溫 17～24°C，降雨機率 10%。",
+      "cities": [
+        "基隆市"
+      ],
+      "district": "",
+      "starts_at": "2026-11-30T06:00:00+08:00",
+      "ends_at": "2026-11-30T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-0de8f8a883ad2309c0f378f7",
+      "category": "天氣預報",
+      "title": "臺中市天氣｜晴時多雲",
+      "summary": "氣溫 17～26°C，降雨機率 0%。",
+      "cities": [
+        "臺中市"
+      ],
+      "district": "",
+      "starts_at": "2026-11-30T06:00:00+08:00",
+      "ends_at": "2026-11-30T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-18ef5ef95e3d12a8118175da",
+      "category": "天氣預報",
+      "title": "南投縣天氣｜晴時多雲",
+      "summary": "氣溫 16～26°C，降雨機率 0%。",
+      "cities": [
+        "南投縣"
+      ],
+      "district": "",
+      "starts_at": "2026-11-30T06:00:00+08:00",
+      "ends_at": "2026-11-30T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-1a104ff4c803850212b8fd0e",
+      "category": "天氣預報",
+      "title": "澎湖縣天氣｜晴時多雲",
+      "summary": "氣溫 21～23°C，降雨機率 0%。",
+      "cities": [
+        "澎湖縣"
+      ],
+      "district": "",
+      "starts_at": "2026-11-30T06:00:00+08:00",
+      "ends_at": "2026-11-30T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-1a7bff9ed46490f7ea1ce36f",
+      "category": "天氣預報",
+      "title": "高雄市天氣｜晴時多雲",
+      "summary": "氣溫 21～27°C，降雨機率 0%。",
+      "cities": [
+        "高雄市"
+      ],
+      "district": "",
+      "starts_at": "2026-11-30T06:00:00+08:00",
+      "ends_at": "2026-11-30T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-44ad843d9b6e0965a2f93e1b",
+      "category": "天氣預報",
+      "title": "彰化縣天氣｜晴時多雲",
+      "summary": "氣溫 17～26°C，降雨機率 0%。",
+      "cities": [
+        "彰化縣"
+      ],
+      "district": "",
+      "starts_at": "2026-11-30T06:00:00+08:00",
+      "ends_at": "2026-11-30T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-5a7692d0eea756fdb09fd3ba",
+      "category": "天氣預報",
+      "title": "雲林縣天氣｜晴時多雲",
+      "summary": "氣溫 17～26°C，降雨機率 0%。",
+      "cities": [
+        "雲林縣"
+      ],
+      "district": "",
+      "starts_at": "2026-11-30T06:00:00+08:00",
+      "ends_at": "2026-11-30T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-5bab4853a81e5d19a743924e",
+      "category": "天氣預報",
+      "title": "嘉義市天氣｜晴時多雲",
+      "summary": "氣溫 17～26°C，降雨機率 0%。",
+      "cities": [
+        "嘉義市"
+      ],
+      "district": "",
+      "starts_at": "2026-11-30T06:00:00+08:00",
+      "ends_at": "2026-11-30T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-6d81af2f228675ca2c9d22f9",
+      "category": "天氣預報",
+      "title": "新竹縣天氣｜晴時多雲",
+      "summary": "氣溫 15～25°C，降雨機率 0%。",
+      "cities": [
+        "新竹縣"
+      ],
+      "district": "",
+      "starts_at": "2026-11-30T06:00:00+08:00",
+      "ends_at": "2026-11-30T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-827194ba21bb908025ec41ee",
+      "category": "天氣預報",
+      "title": "新北市天氣｜晴時多雲",
+      "summary": "氣溫 16～26°C，降雨機率 10%。",
+      "cities": [
+        "新北市"
+      ],
+      "district": "",
+      "starts_at": "2026-11-30T06:00:00+08:00",
+      "ends_at": "2026-11-30T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-848a4f813a34b4a2dab73f24",
+      "category": "天氣預報",
+      "title": "宜蘭縣天氣｜晴時多雲",
+      "summary": "氣溫 15～24°C，降雨機率 10%。",
+      "cities": [
+        "宜蘭縣"
+      ],
+      "district": "",
+      "starts_at": "2026-11-30T06:00:00+08:00",
+      "ends_at": "2026-11-30T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-84994b1818dbe72bff3b27fa",
+      "category": "天氣預報",
+      "title": "嘉義縣天氣｜晴時多雲",
+      "summary": "氣溫 17～26°C，降雨機率 0%。",
+      "cities": [
+        "嘉義縣"
+      ],
+      "district": "",
+      "starts_at": "2026-11-30T06:00:00+08:00",
+      "ends_at": "2026-11-30T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-93ea6d8103b869a009544fcb",
+      "category": "天氣預報",
+      "title": "金門縣天氣｜晴時多雲",
+      "summary": "氣溫 15～22°C，降雨機率 0%。",
+      "cities": [
+        "金門縣"
+      ],
+      "district": "",
+      "starts_at": "2026-11-30T06:00:00+08:00",
+      "ends_at": "2026-11-30T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-9536f3b1858359ed2841c09e",
+      "category": "天氣預報",
+      "title": "花蓮縣天氣｜晴時多雲",
+      "summary": "氣溫 16～23°C，降雨機率 10%。",
+      "cities": [
+        "花蓮縣"
+      ],
+      "district": "",
+      "starts_at": "2026-11-30T06:00:00+08:00",
+      "ends_at": "2026-11-30T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-ac0ac3cc5cbdc287438afb00",
+      "category": "天氣預報",
+      "title": "苗栗縣天氣｜晴時多雲",
+      "summary": "氣溫 14～25°C，降雨機率 0%。",
+      "cities": [
+        "苗栗縣"
+      ],
+      "district": "",
+      "starts_at": "2026-11-30T06:00:00+08:00",
+      "ends_at": "2026-11-30T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-c6bb454de328bcc8dbc3cf5f",
+      "category": "天氣預報",
+      "title": "臺東縣天氣｜晴時多雲",
+      "summary": "氣溫 18～24°C，降雨機率 10%。",
+      "cities": [
+        "臺東縣"
+      ],
+      "district": "",
+      "starts_at": "2026-11-30T06:00:00+08:00",
+      "ends_at": "2026-11-30T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-e15e38c93e4e156a99fa251d",
+      "category": "天氣預報",
+      "title": "屏東縣天氣｜晴時多雲",
+      "summary": "氣溫 19～27°C，降雨機率 0%。",
+      "cities": [
+        "屏東縣"
+      ],
+      "district": "",
+      "starts_at": "2026-11-30T06:00:00+08:00",
+      "ends_at": "2026-11-30T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-e653519507c9d271eb440132",
+      "category": "天氣預報",
+      "title": "臺南市天氣｜晴時多雲",
+      "summary": "氣溫 20～25°C，降雨機率 0%。",
+      "cities": [
+        "臺南市"
+      ],
+      "district": "",
+      "starts_at": "2026-11-30T06:00:00+08:00",
+      "ends_at": "2026-11-30T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-eb85bddfc1eb5ae635b05f3b",
+      "category": "天氣預報",
+      "title": "連江縣天氣｜晴時多雲",
+      "summary": "氣溫 15～21°C，降雨機率 0%。",
+      "cities": [
+        "連江縣"
+      ],
+      "district": "",
+      "starts_at": "2026-11-30T06:00:00+08:00",
+      "ends_at": "2026-11-30T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-fba5ebeae1941ba6e06e4b42",
+      "category": "天氣預報",
+      "title": "臺北市天氣｜晴時多雲",
+      "summary": "氣溫 16～26°C，降雨機率 10%。",
+      "cities": [
+        "臺北市"
+      ],
+      "district": "",
+      "starts_at": "2026-11-30T06:00:00+08:00",
+      "ends_at": "2026-11-30T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-fc8f3d60f49b9125757a082d",
+      "category": "天氣預報",
+      "title": "桃園市天氣｜晴時多雲",
+      "summary": "氣溫 15～25°C，降雨機率 0%。",
+      "cities": [
+        "桃園市"
+      ],
+      "district": "",
+      "starts_at": "2026-11-30T06:00:00+08:00",
+      "ends_at": "2026-11-30T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-fd0a8a8bc91d921b95383a50",
+      "category": "天氣預報",
+      "title": "新竹市天氣｜晴時多雲",
+      "summary": "氣溫 15～24°C，降雨機率 0%。",
+      "cities": [
+        "新竹市"
+      ],
+      "district": "",
+      "starts_at": "2026-11-30T06:00:00+08:00",
+      "ends_at": "2026-11-30T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
     },
     {
       "id": "power-22ab43fb29e10cbc216400f1",
