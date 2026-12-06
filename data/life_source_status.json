@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-05T03:47:22.722218+00:00",
+  "checked_at": "2026-12-06T03:26:40.436593+00:00",
   "version": "8.6",
   "retention": {
     "weather_days": 3,
@@ -10,12 +10,12 @@
   "sources": {
     "預定停水": {
       "state": "ok",
-      "items": 24,
-      "last_success_at": "2026-12-05T03:46:40.333834+00:00",
+      "items": 8,
+      "last_success_at": "2026-12-06T03:25:47.242924+00:00",
       "hours_since_success": 0,
       "stale": false,
       "quality": {
-        "raw_rows": 24,
+        "raw_rows": 8,
         "excluded": {}
       }
     },
@@ -23,14 +23,14 @@
       "state": "error",
       "items": 0,
       "last_success_at": "2026-11-27T04:27:33.198921+00:00",
-      "hours_since_success": 191.3,
+      "hours_since_success": 215.0,
       "stale": true,
-      "message": "RuntimeError: TimeoutError: The read operation timed out"
+      "message": "RuntimeError: URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     "天氣預報": {
       "state": "ok",
       "items": 66,
-      "last_success_at": "2026-12-05T03:46:40.333834+00:00",
+      "last_success_at": "2026-12-06T03:25:47.242924+00:00",
       "hours_since_success": 0,
       "stale": false,
       "quality": {
@@ -40,12 +40,12 @@
     },
     "W-C0033-006": {
       "state": "ok",
-      "items": 0,
-      "last_success_at": "2026-12-05T03:46:40.333834+00:00",
+      "items": 1,
+      "last_success_at": "2026-12-06T03:25:47.242924+00:00",
       "hours_since_success": 0,
       "stale": false,
       "quality": {
-        "raw_rows": 0,
+        "raw_rows": 1,
         "excluded": {}
       }
     },
@@ -76,7 +76,7 @@
     "W-C0033-010": {
       "state": "ok",
       "items": 0,
-      "last_success_at": "2026-12-05T03:46:40.333834+00:00",
+      "last_success_at": "2026-12-06T03:25:47.242924+00:00",
       "hours_since_success": 0,
       "stale": false,
       "quality": {
@@ -103,14 +103,15 @@
       "note": "官方來源待驗證"
     }
   },
-  "items": 5002,
+  "items": 4096,
   "category_counts": {
-    "預定停水": 24,
-    "預定停電": 4912,
+    "預定停電": 4021,
+    "預定停水": 8,
+    "天氣警示": 1,
     "天氣預報": 66
   },
-  "removed_expired_old_items": 314,
-  "retained_during_source_errors": 4912,
+  "removed_expired_old_items": 959,
+  "retained_during_source_errors": 4021,
   "deduplicated_records": 0,
   "note": "僅顯示有效公告；新增模組未驗證前不刊登資料；stale 代表來源成功更新超過24小時。"
 }
