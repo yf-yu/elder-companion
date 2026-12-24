@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23T02:49:57.199506+00:00",
+  "checked_at": "2026-12-24T02:54:09.732123+00:00",
   "version": "8.6",
   "retention": {
     "weather_days": 3,
@@ -10,12 +10,12 @@
   "sources": {
     "預定停水": {
       "state": "ok",
-      "items": 44,
-      "last_success_at": "2026-12-23T02:49:04.685016+00:00",
+      "items": 47,
+      "last_success_at": "2026-12-24T02:53:15.668550+00:00",
       "hours_since_success": 0,
       "stale": false,
       "quality": {
-        "raw_rows": 44,
+        "raw_rows": 47,
         "excluded": {}
       }
     },
@@ -23,14 +23,14 @@
       "state": "error",
       "items": 0,
       "last_success_at": "2026-12-22T03:27:43.373783+00:00",
-      "hours_since_success": 23.4,
-      "stale": false,
+      "hours_since_success": 47.4,
+      "stale": true,
       "message": "RuntimeError: URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     "天氣預報": {
       "state": "ok",
       "items": 66,
-      "last_success_at": "2026-12-23T02:49:04.685016+00:00",
+      "last_success_at": "2026-12-24T02:53:15.668550+00:00",
       "hours_since_success": 0,
       "stale": false,
       "quality": {
@@ -41,7 +41,7 @@
     "W-C0033-006": {
       "state": "ok",
       "items": 1,
-      "last_success_at": "2026-12-23T02:49:04.685016+00:00",
+      "last_success_at": "2026-12-24T02:53:15.668550+00:00",
       "hours_since_success": 0,
       "stale": false,
       "quality": {
@@ -76,7 +76,7 @@
     "W-C0033-010": {
       "state": "ok",
       "items": 0,
-      "last_success_at": "2026-12-23T02:49:04.685016+00:00",
+      "last_success_at": "2026-12-24T02:53:15.668550+00:00",
       "hours_since_success": 0,
       "stale": false,
       "quality": {
@@ -103,15 +103,15 @@
       "note": "官方來源待驗證"
     }
   },
-  "items": 7508,
+  "items": 6695,
   "category_counts": {
-    "預定停水": 44,
+    "預定停水": 47,
+    "預定停電": 6581,
     "天氣預報": 66,
-    "預定停電": 7397,
     "天氣警示": 1
   },
-  "removed_expired_old_items": 1020,
-  "retained_during_source_errors": 7397,
+  "removed_expired_old_items": 902,
+  "retained_during_source_errors": 6581,
   "deduplicated_records": 0,
   "note": "僅顯示有效公告；新增模組未驗證前不刊登資料；stale 代表來源成功更新超過24小時。"
 }
