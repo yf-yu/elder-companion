@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-24T02:54:09.732123+00:00",
+  "checked_at": "2026-12-25T02:44:10.462171+00:00",
   "version": "8.6",
   "retention": {
     "weather_days": 3,
@@ -10,27 +10,37 @@
   "sources": {
     "預定停水": {
       "state": "ok",
-      "items": 47,
-      "last_success_at": "2026-12-24T02:53:15.668550+00:00",
+      "items": 28,
+      "last_success_at": "2026-12-25T02:43:50.522421+00:00",
       "hours_since_success": 0,
       "stale": false,
       "quality": {
-        "raw_rows": 47,
+        "raw_rows": 28,
         "excluded": {}
       }
     },
     "預定停電": {
-      "state": "error",
-      "items": 0,
-      "last_success_at": "2026-12-22T03:27:43.373783+00:00",
-      "hours_since_success": 47.4,
-      "stale": true,
-      "message": "RuntimeError: URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+      "state": "ok",
+      "items": 8948,
+      "last_success_at": "2026-12-25T02:43:50.522421+00:00",
+      "hours_since_success": 0,
+      "stale": false,
+      "quality": {
+        "raw_rows": 9829,
+        "excluded": {
+          "地區無法辨識": 6,
+          "已結束": 113,
+          "超過30天": 573,
+          "缺少範圍": 5,
+          "時間無法解析": 184,
+          "相同公告ID": 0
+        }
+      }
     },
     "天氣預報": {
       "state": "ok",
       "items": 66,
-      "last_success_at": "2026-12-24T02:53:15.668550+00:00",
+      "last_success_at": "2026-12-25T02:43:50.522421+00:00",
       "hours_since_success": 0,
       "stale": false,
       "quality": {
@@ -41,7 +51,7 @@
     "W-C0033-006": {
       "state": "ok",
       "items": 1,
-      "last_success_at": "2026-12-24T02:53:15.668550+00:00",
+      "last_success_at": "2026-12-25T02:43:50.522421+00:00",
       "hours_since_success": 0,
       "stale": false,
       "quality": {
@@ -76,7 +86,7 @@
     "W-C0033-010": {
       "state": "ok",
       "items": 0,
-      "last_success_at": "2026-12-24T02:53:15.668550+00:00",
+      "last_success_at": "2026-12-25T02:43:50.522421+00:00",
       "hours_since_success": 0,
       "stale": false,
       "quality": {
@@ -103,15 +113,15 @@
       "note": "官方來源待驗證"
     }
   },
-  "items": 6695,
+  "items": 8910,
   "category_counts": {
-    "預定停水": 47,
-    "預定停電": 6581,
+    "預定停水": 28,
     "天氣預報": 66,
+    "預定停電": 8815,
     "天氣警示": 1
   },
-  "removed_expired_old_items": 902,
-  "retained_during_source_errors": 6581,
-  "deduplicated_records": 0,
+  "removed_expired_old_items": 586,
+  "retained_during_source_errors": 0,
+  "deduplicated_records": 133,
   "note": "僅顯示有效公告；新增模組未驗證前不刊登資料；stale 代表來源成功更新超過24小時。"
 }
