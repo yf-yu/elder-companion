@@ -1,5129 +1,19 @@
 {
-  "generated_at": "2027-01-01T03:05:52.791688+00:00",
+  "generated_at": "2027-01-02T02:52:38.864240+00:00",
   "items": [
     {
-      "id": "water-25c37ccffaba1a7a29024943",
-      "category": "預定停水",
-      "title": "停水通知｜南投縣名間鄉",
-      "summary": "影響地區：南投縣/名間鄉/出林虎路一段、出林虎路二段。；原因：[出林虎路一段破管搶修]",
-      "cities": [
-        "南投縣"
-      ],
-      "district": "名間鄉",
-      "starts_at": "2027-01-01T08:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣自來水公司",
-      "url": "https://data.gov.tw/dataset/6050"
-    },
-    {
-      "id": "water-c987d47ea97d261aaf69eee6",
+      "id": "water-be5af0455c9f62357df76723",
       "category": "預定停水",
       "title": "停水通知｜嘉義市東區",
-      "summary": "影響地區：嘉義市/東區/民樂街。；原因：[為辦理「嘉義市大雅路二段、民生北路等汰換管線工程」,致轄區內部分地區停水,請責用戶配合節約用水並預作儲水準備。造成不便之處,敏請見諒。]",
+      "summary": "影響地區：嘉義市/東區/新店里。共1個村里。嘉義市東區義教西路52號對面管線搶修嘉義市/東區/新店里。共1個村里。；原因：[嘉義市東區義教西路52號對面管線搶修]",
       "cities": [
         "嘉義市"
       ],
       "district": "東區",
-      "starts_at": "2027-01-01T08:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
+      "starts_at": "2027-01-01T22:55:00+08:00",
+      "ends_at": "2027-01-02T15:00:00+08:00",
       "source": "台灣自來水公司",
       "url": "https://data.gov.tw/dataset/6050"
-    },
-    {
-      "id": "power-0009c43d6d44026f79dc64bd",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣和美鄉；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-00677956b7974d020552d492",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣和美鎮柑子井段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-028810d20227d448e1158ece",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣和美鎮忠明段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-07052ff57de17e9e7d1c98fa",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣和美鎮竹園段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-152340ff8e36532c9d9b6ea0",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣和美鎮竹圍里；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-1713f94bfe7a63905194d5ad",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣和美鎮柑子井段柑子井小段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-17c50d70c3b76570e92c2ba4",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮廣興段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-234972e5c413fb615cedd3da",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣和美鎮柑竹路；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-25f50b794a2e5bdcc09a7d5d",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣和美鎮竹仔頭段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-2e2fb6d6a84ef059592fbe74",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣和美鎮竹園里；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-370940fbaf3b0badbfa308f9",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮竹圍子段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-40bb758db64ea7b1dda6ab01",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-49efc9a867c27383f82178d5",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮廣興巷；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-4ddeeb7b2b15bcfc4d67a563",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮廣東巷；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-51134218b2870c142e8282f5",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣和美鎮美寮路二段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-55653dd77550fba2d728efad",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣和美鎮柑井里；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-5b3e92606b534e6163bfb50d",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣和美鎮和群段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-610383e3a236965fd5083c18",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮新興段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-6278516a95413a77c55f3b51",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣和美鎮彰新路四段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-65ed13ac9260cd91cf3e2696",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮萬興段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-6a1c4c8abe29f2637fe21cbd",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣和美鎮彰新路；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-76d1a3ee0a12a73c46314502",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣和美鎮竹圍段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-87cc37c7d14ba6c6d3cf1afa",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣和美鎮頭前寮段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-8f72941acb082480bbfad141",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮外竹里；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-91904547182d2e61a6ff7bfc",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣和美鎮竹營里；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-9c8ef039e2360865287b56fa",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣和美鎮彰新路五段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-9d5a48f8794f5e251190f5cb",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮復興段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-aadbb3fafc98c4c63533fa23",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮廣興里廣興巷；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-b4e6f90369dff420a9c86d88",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮香田里；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-be857a21e5845eb6133493b0",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮中西段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-cd53b668b2d5c309e9f4fd59",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣和美鎮美寮路一段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-d405f309ae65d7eb709ab8f5",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮香田里竹圍巷；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-d91cf7ffd9ee89d0d996ae58",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣和美鎮中圍里；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-e18d6d7246e83e345b3c0dd1",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮火燒厝段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-ea8aa0f19c687ef29608fd5a",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮竹圍段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-eb84dbf0f51abc9b7f8e8d52",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮廣興里；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-f9981e05880be70e7081366f",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣和美鎮；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "water-8e1ba0cd3ac3f196f120cfc7",
-      "category": "預定停水",
-      "title": "停水通知｜屏東縣長治鄉",
-      "summary": "影響地區：屏東縣/內埔鄉/三和路。長治鄉/三和路。；原因：[屏東縣長治鄉榮華村三和路破管搶修]",
-      "cities": [
-        "屏東縣"
-      ],
-      "district": "長治鄉",
-      "starts_at": "2027-01-01T08:03:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣自來水公司",
-      "url": "https://data.gov.tw/dataset/6050"
-    },
-    {
-      "id": "water-211419962f56d9701dd25dea",
-      "category": "預定停水",
-      "title": "停水通知｜臺中市豐原區",
-      "summary": "影響地區：台中市豐原區南村里圓環東路８９２巷；原因：[台中市豐原區南村里圓環東路８９２巷６號漏水搶修。]",
-      "cities": [
-        "臺中市"
-      ],
-      "district": "豐原區",
-      "starts_at": "2027-01-01T08:29:00+08:00",
-      "ends_at": "2027-01-01T15:00:00+08:00",
-      "source": "台灣自來水公司",
-      "url": "https://data.gov.tw/dataset/6050"
-    },
-    {
-      "id": "water-2b449ee383f416e46659e663",
-      "category": "預定停水",
-      "title": "停水通知｜高雄市前鎮區",
-      "summary": "影響地區：前鎮區鎮東一街(康和路至康定路口)、鎮國路、鎮富街、康定路、德昌路；原因：[鎮東一街等汰換管線工程施工停水]",
-      "cities": [
-        "高雄市"
-      ],
-      "district": "前鎮區",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T16:30:00+08:00",
-      "source": "台灣自來水公司",
-      "url": "https://data.gov.tw/dataset/6050"
-    },
-    {
-      "id": "power-012a4b71fd0279507efe1e4e",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣花壇鄉長春村；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T17:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-02f02916f26d573170289cc8",
-      "category": "預定停電",
-      "title": "預定停電｜台電嘉義區營業處",
-      "summary": "停電範圍：嘉義縣水上鄉水上段水上小段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "嘉義縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T16:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-052e07ee7a1f579ec3ece4ca",
-      "category": "預定停電",
-      "title": "預定停電｜台電嘉義區營業處",
-      "summary": "停電範圍：嘉義縣水上鄉下寮村下寮；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "嘉義縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T16:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-09f96e1d39860240c958f489",
-      "category": "預定停電",
-      "title": "預定停電｜台電雲林區營業處",
-      "summary": "停電範圍：雲林縣西螺鎮埔西段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "雲林縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T14:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-0c088596668ff182e4bea67e",
-      "category": "預定停電",
-      "title": "預定停電｜台電新營區營業處",
-      "summary": "停電範圍：台南市麻豆區營後段；工作內容：管線遷移；查詢電話：1911",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-0c3562fa5ea0911ed758b2e2",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣鹿港鎮鹿新路；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-0e1f2bb7d3482469738ed632",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣花壇鄉花壇段中庄小段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T17:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-117a67b50e177825208ac323",
-      "category": "預定停電",
-      "title": "預定停電｜台電新營區營業處",
-      "summary": "停電範圍：台南市學甲區學甲段；工作內容：管線遷移；查詢電話：1911",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T12:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-14aa2d9d86b7bfc3a8bbd780",
-      "category": "預定停電",
-      "title": "預定停電｜台電嘉義區營業處",
-      "summary": "停電範圍：嘉義縣水上鄉下寮新段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "嘉義縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T16:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-196825d195330b07de37d07e",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣員林市三多街；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T17:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-1a7921a4067c0791893e7ce9",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣大村鄉聖瑤西路；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T17:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-1b85e31e5f33260e341f4f20",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣花壇鄉新三家春段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T17:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-1d8b1299adbc657bf6db7c07",
-      "category": "預定停電",
-      "title": "預定停電｜台電新營區營業處",
-      "summary": "停電範圍：台南市學甲區秀昌里；工作內容：管線遷移；查詢電話：1911",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T12:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-21a5535f9baf83c56fc66252",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣花壇鄉油車巷；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T17:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-24041d2f6840c14ffb466bbe",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣員林市橋愛段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T17:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-24f63f4614f981718be3275a",
-      "category": "預定停電",
-      "title": "預定停電｜台電雲林區營業處",
-      "summary": "停電範圍：雲林縣東勢鄉龍潭村；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "雲林縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-2d2f90bb973e0501372cf04d",
-      "category": "預定停電",
-      "title": "預定停電｜台電雲林區營業處",
-      "summary": "停電範圍：雲林縣二崙鄉永定厝段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "雲林縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T14:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-2f21023cb61837978dc2c7d6",
-      "category": "預定停電",
-      "title": "預定停電｜台電嘉義區營業處",
-      "summary": "停電範圍：嘉義縣水上鄉粗溪村；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "嘉義縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T16:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-331e51f56c6f17b43e638ed3",
-      "category": "預定停電",
-      "title": "預定停電｜台電雲林區營業處",
-      "summary": "停電範圍：雲林縣西螺鎮福田里社口；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "雲林縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T14:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-36b3cb7415659db8afc073c1",
-      "category": "預定停電",
-      "title": "預定停電｜台電雲林區營業處",
-      "summary": "停電範圍：雲林縣東勢鄉昌南村；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "雲林縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-3b62a11b521750ce24f33b60",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣員林市員林大道四段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T17:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-3cd8be5dbab227716499d9d4",
-      "category": "預定停電",
-      "title": "預定停電｜台電台南區營業處",
-      "summary": "停電範圍：台南市七股區篤加里篤加；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T16:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-3f5d52b6858f34f35d5c70ca",
-      "category": "預定停電",
-      "title": "預定停電｜台電台南區營業處",
-      "summary": "停電範圍：台南市七股區新篤加段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T16:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-4366bf1e03885737e045b4c5",
-      "category": "預定停電",
-      "title": "預定停電｜台電雲林區營業處",
-      "summary": "停電範圍：雲林縣二崙鄉定安路；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "雲林縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T14:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-45479e16bc404bdf13ba6c29",
-      "category": "預定停電",
-      "title": "預定停電｜台電新營區營業處",
-      "summary": "停電範圍：台南市麻豆區營後；工作內容：管線遷移；查詢電話：1911",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-47e491771daa18d7dbfd8849",
-      "category": "預定停電",
-      "title": "預定停電｜台電雲林區營業處",
-      "summary": "停電範圍：雲林縣虎尾鎮中正路；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "雲林縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T14:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-493818d8d47f0787be460f59",
-      "category": "預定停電",
-      "title": "預定停電｜台電雲林區營業處",
-      "summary": "停電範圍：雲林縣東勢鄉東西段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "雲林縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-4c9fda373cca1b0d5ca617df",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣員林市三多五街；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T17:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-53968e72a2a328032092c5d2",
-      "category": "預定停電",
-      "title": "預定停電｜台電雲林區營業處",
-      "summary": "停電範圍：雲林縣二崙鄉田頭路；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "雲林縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T14:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-5bb6d6f87dd2602bbfb17499",
-      "category": "預定停電",
-      "title": "預定停電｜台電新營區營業處",
-      "summary": "停電範圍：台南市麻豆區港子尾段；工作內容：管線遷移；查詢電話：1911",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-5c2d98b3b72c562657ae2ba4",
-      "category": "預定停電",
-      "title": "預定停電｜台電新營區營業處",
-      "summary": "停電範圍：台南市麻豆區港尾里港子尾；工作內容：管線遷移；查詢電話：1911",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-5ce0bfa6c5936fa9d5e5a275",
-      "category": "預定停電",
-      "title": "預定停電｜台電雲林區營業處",
-      "summary": "停電範圍：雲林縣西螺鎮安定里；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "雲林縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T14:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-5d60eee0c064e2dc509a6af5",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣花壇鄉東彰北路六段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T17:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-5d7ba2aa30ade0b7f1e05278",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣花壇鄉三家春段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T17:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-5e3b876952ff5bbdc9e65d4d",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣員林市多福街；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T17:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-5f29af8b986a5ddff533ebea",
-      "category": "預定停電",
-      "title": "預定停電｜台電嘉義區營業處",
-      "summary": "停電範圍：嘉義縣水上鄉粗溪村中山路二段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "嘉義縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T16:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-61ad3688efb5c138dcba005b",
-      "category": "預定停電",
-      "title": "預定停電｜台電雲林區營業處",
-      "summary": "停電範圍：雲林縣西螺鎮；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "雲林縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T14:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-67a8f25aaf064cdba381cd1a",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣鹿港鎮海埔里；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-67d771c7f539021ece65e6f2",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣員林市興華東街；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T17:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-68c1d1f06cfba3657e85e722",
-      "category": "預定停電",
-      "title": "預定停電｜台電新營區營業處",
-      "summary": "停電範圍：台南市學甲區信義段；工作內容：管線遷移；查詢電話：1911",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T12:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-6a9f2d94750e2b7820c460c1",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣員林市三多東街；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T17:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-70215ae01b33ca2484b42806",
-      "category": "預定停電",
-      "title": "預定停電｜台電雲林區營業處",
-      "summary": "停電範圍：雲林縣東勢鄉龍潭段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "雲林縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-70e4c05b5aabffb0e154ed14",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣花壇鄉新金墩段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T17:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-71b0aca40cdf181f8318721d",
-      "category": "預定停電",
-      "title": "預定停電｜台電雲林區營業處",
-      "summary": "停電範圍：雲林縣東勢鄉東勢西路；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "雲林縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-788acb84b15cbb25d54a2b7d",
-      "category": "預定停電",
-      "title": "預定停電｜台電雲林區營業處",
-      "summary": "停電範圍：雲林縣東勢鄉東南村；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "雲林縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-7fc248951ff7526ed58393a6",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣大村鄉平和段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T17:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-86cc8cac86ddee1d11515bbc",
-      "category": "預定停電",
-      "title": "預定停電｜台電雲林區營業處",
-      "summary": "停電範圍：雲林縣二崙鄉定安村；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "雲林縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T14:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-88b079a733827fd7394a53f3",
-      "category": "預定停電",
-      "title": "預定停電｜台電嘉義區營業處",
-      "summary": "停電範圍：嘉義縣水上鄉下寮村中山路二段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "嘉義縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T16:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-898ca146fa1509230b28a2d4",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣大村鄉平和村；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T17:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-8d30421e65f9d673730974bd",
-      "category": "預定停電",
-      "title": "預定停電｜台電嘉義區營業處",
-      "summary": "停電範圍：嘉義縣水上鄉下寮小段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "嘉義縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T16:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-8fd16cde663b8a2337c3e7b6",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣花壇鄉花壇段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T17:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-97b49953fb00bc2ae7b29803",
-      "category": "預定停電",
-      "title": "預定停電｜台電新營區營業處",
-      "summary": "停電範圍：台南市學甲區學甲東段；工作內容：管線遷移；查詢電話：1911",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-97cfd3a47ccebd44efe484b8",
-      "category": "預定停電",
-      "title": "預定停電｜台電雲林區營業處",
-      "summary": "停電範圍：雲林縣東勢鄉東北村；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "雲林縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-9ae626c46c6357bfd429a529",
-      "category": "預定停電",
-      "title": "預定停電｜台電新營區營業處",
-      "summary": "停電範圍：台南市學甲區宅港；工作內容：管線遷移；查詢電話：1911",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-9b0610d138991e2a5aec10a5",
-      "category": "預定停電",
-      "title": "預定停電｜台電嘉義區營業處",
-      "summary": "停電範圍：嘉義縣水上鄉粗溪新段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "嘉義縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T16:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-9c504ea83e62888500f88d34",
-      "category": "預定停電",
-      "title": "預定停電｜台電新營區營業處",
-      "summary": "停電範圍：台南市學甲區豐和里；工作內容：管線遷移；查詢電話：1911",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-9e1fb0ec5ac8d7a2301f0c00",
-      "category": "預定停電",
-      "title": "預定停電｜台電嘉義區營業處",
-      "summary": "停電範圍：嘉義縣水上鄉水上段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "嘉義縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T16:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-9eda5e7569a86adf5f3a8860",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣員林市橋愛街；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T17:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-9f8516946a54ba634d1b62af",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣大村鄉埤子頭段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T17:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-9fe69a9dc9707b3b5b9f951e",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣大村鄉山腳路；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T17:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-a05a44d7dfab396442ed5826",
-      "category": "預定停電",
-      "title": "預定停電｜台電雲林區營業處",
-      "summary": "停電範圍：雲林縣二崙鄉永定村；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "雲林縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T14:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-a16a3d2fc88ed8b2117e3300",
-      "category": "預定停電",
-      "title": "預定停電｜台電嘉義區營業處",
-      "summary": "停電範圍：嘉義縣水上鄉粗溪段粗溪小段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "嘉義縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T16:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-a2fcca9793cef2b470f581e1",
-      "category": "預定停電",
-      "title": "預定停電｜台電新營區營業處",
-      "summary": "停電範圍：台南市學甲區明宜里；工作內容：管線遷移；查詢電話：1911",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T12:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-a69e80ee06beb61fcc32ec4a",
-      "category": "預定停電",
-      "title": "預定停電｜台電新營區營業處",
-      "summary": "停電範圍：台南市學甲區中山路；工作內容：管線遷移；查詢電話：1911",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T12:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-aa14a59e2eec2be98568ab50",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣大村鄉聖瑤西路二段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T17:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-acb98e3300c95df8c013efc7",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣花壇鄉中山路一段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T17:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-aee448361468cea463cee15a",
-      "category": "預定停電",
-      "title": "預定停電｜台電台南區營業處",
-      "summary": "停電範圍：台南市佳里區佳安南路；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T16:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-b0355e6899459fedb62a707c",
-      "category": "預定停電",
-      "title": "預定停電｜台電台南區營業處",
-      "summary": "停電範圍：台南市佳里區佳安中街；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T16:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-b0e3fc85b9bd54c262caee09",
-      "category": "預定停電",
-      "title": "預定停電｜台電雲林區營業處",
-      "summary": "停電範圍：雲林縣二崙鄉永定路；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "雲林縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T14:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-b30f8cb37dea3e43b366c4e1",
-      "category": "預定停電",
-      "title": "預定停電｜台電台南區營業處",
-      "summary": "停電範圍：台南市七股區篤加里；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T16:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-bb6ce56c5bd1a3c9f0d26274",
-      "category": "預定停電",
-      "title": "預定停電｜台電新營區營業處",
-      "summary": "停電範圍：台南市學甲區一秀里；工作內容：管線遷移；查詢電話：1911",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T12:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-bdbc35b0116b765d6a5dbbe5",
-      "category": "預定停電",
-      "title": "預定停電｜台電新營區營業處",
-      "summary": "停電範圍：台南市麻豆區港子尾；工作內容：管線遷移；查詢電話：1911",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-c096e20f2a3660492d53d080",
-      "category": "預定停電",
-      "title": "預定停電｜台電嘉義區營業處",
-      "summary": "停電範圍：嘉義縣水上鄉粗溪段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "嘉義縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T16:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-c81d88b2233e3d509c982a9a",
-      "category": "預定停電",
-      "title": "預定停電｜台電嘉義區營業處",
-      "summary": "停電範圍：嘉義縣水上鄉水西段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "嘉義縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T16:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-cb99ce86ffa0de394c307b25",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣花壇鄉永春村；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T17:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-d0d0a180ac6ccf48d232db1f",
-      "category": "預定停電",
-      "title": "預定停電｜台電雲林區營業處",
-      "summary": "停電範圍：雲林縣東勢鄉東勢厝段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "雲林縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-d1b0850c1015d7c272fff246",
-      "category": "預定停電",
-      "title": "預定停電｜台電新營區營業處",
-      "summary": "停電範圍：台南市麻豆區客子寮段；工作內容：管線遷移；查詢電話：1911",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-d8f2cc6408d1e36b1eb698a2",
-      "category": "預定停電",
-      "title": "預定停電｜台電雲林區營業處",
-      "summary": "停電範圍：雲林縣二崙鄉尖厝崙；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "雲林縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T14:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-dd01f4e708b40af4b5e5cf84",
-      "category": "預定停電",
-      "title": "預定停電｜台電嘉義區營業處",
-      "summary": "停電範圍：嘉義縣水上鄉下寮村；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "嘉義縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T16:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-de1d091e7fb76d2a9920740b",
-      "category": "預定停電",
-      "title": "預定停電｜台電雲林區營業處",
-      "summary": "停電範圍：雲林縣西螺鎮河南里；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "雲林縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T14:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-dee2988ac0968bb6706b9035",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣員林市三多六街；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T17:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-e04046f98963c99bd2f92c69",
-      "category": "預定停電",
-      "title": "預定停電｜台電台南區營業處",
-      "summary": "停電範圍：台南市七股區篤加段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T16:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-e1976cd7839b417aad9a919f",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣花壇鄉彰員路１段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T17:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-e2c23f2562c6f7af83aa1ba7",
-      "category": "預定停電",
-      "title": "預定停電｜台電嘉義區營業處",
-      "summary": "停電範圍：嘉義縣水上鄉粗溪村粗溪；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "嘉義縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T16:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-e3193679c6381c59446d9a1b",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣員林市大勇街；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T17:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-e81a98aa332a1c1788a60302",
-      "category": "預定停電",
-      "title": "預定停電｜台電新營區營業處",
-      "summary": "停電範圍：台南市學甲區宅子港段；工作內容：管線遷移；查詢電話：1911",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-ea565f5533288e49ce028be8",
-      "category": "預定停電",
-      "title": "預定停電｜台電台南區營業處",
-      "summary": "停電範圍：台南市佳里區佳安西路；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T16:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-ebfcc2e861b5d7533350b482",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣花壇鄉斑鳩路；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T17:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-eca2de0d09f13e7c285b6858",
-      "category": "預定停電",
-      "title": "預定停電｜台電雲林區營業處",
-      "summary": "停電範圍：雲林縣西螺鎮福田里；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "雲林縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T14:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-f3223b38edde69f1c1affce9",
-      "category": "預定停電",
-      "title": "預定停電｜台電新營區營業處",
-      "summary": "停電範圍：台南市麻豆區港尾里；工作內容：管線遷移；查詢電話：1911",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-f32f46e0e83a61aefcfadc87",
-      "category": "預定停電",
-      "title": "預定停電｜台電新營區營業處",
-      "summary": "停電範圍：台南市麻豆區麻學路二段；工作內容：管線遷移；查詢電話：1911",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-f9a8aba8fb5b080bc4d18781",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣員林市三多七街；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T17:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-fee3e2c858666e4aa809f6de",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣鹿港鎮鹿工北六路；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-ff5b7536edc8b0562acbb16d",
-      "category": "預定停電",
-      "title": "預定停電｜台電新營區營業處",
-      "summary": "停電範圍：台南市麻豆區港尾里營後；工作內容：管線遷移；查詢電話：1911",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:30:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-05dd29da785a01cda54b4e91",
-      "category": "預定停電",
-      "title": "預定停電｜台電雲林區營業處",
-      "summary": "停電範圍：雲林縣斗南鎮復興路；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "雲林縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:40:00+08:00",
-      "ends_at": "2027-01-01T14:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-0c3f3c55f2ad7d4032727011",
-      "category": "預定停電",
-      "title": "預定停電｜台電雲林區營業處",
-      "summary": "停電範圍：雲林縣斗南鎮大東里；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "雲林縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:40:00+08:00",
-      "ends_at": "2027-01-01T14:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-1de8e45d3521535b9b4b5dee",
-      "category": "預定停電",
-      "title": "預定停電｜台電雲林區營業處",
-      "summary": "停電範圍：雲林縣斗南鎮；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "雲林縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:40:00+08:00",
-      "ends_at": "2027-01-01T14:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-27d8235b04c74e2162417bf9",
-      "category": "預定停電",
-      "title": "預定停電｜台電高雄區營業處",
-      "summary": "停電範圍：高雄市三民區九如一路；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "高雄市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:40:00+08:00",
-      "ends_at": "2027-01-01T13:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-2bcea77a4870d1fbba63397f",
-      "category": "預定停電",
-      "title": "預定停電｜台電雲林區營業處",
-      "summary": "停電範圍：雲林縣斗南鎮四維路；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "雲林縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:40:00+08:00",
-      "ends_at": "2027-01-01T14:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-48f32d08b9d66896e62689ff",
-      "category": "預定停電",
-      "title": "預定停電｜台電高雄區營業處",
-      "summary": "停電範圍：高雄市三民區堯山街；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "高雄市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:40:00+08:00",
-      "ends_at": "2027-01-01T13:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-4b1e755eb66706e65554a045",
-      "category": "預定停電",
-      "title": "預定停電｜台電高雄區營業處",
-      "summary": "停電範圍：高雄市三民區民族一路；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "高雄市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:40:00+08:00",
-      "ends_at": "2027-01-01T13:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-858137f3c2cfa6cc0185e234",
-      "category": "預定停電",
-      "title": "預定停電｜台電雲林區營業處",
-      "summary": "停電範圍：雲林縣斗南鎮化日路；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "雲林縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:40:00+08:00",
-      "ends_at": "2027-01-01T14:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-97a90018853849dd497dea08",
-      "category": "預定停電",
-      "title": "預定停電｜台電雲林區營業處",
-      "summary": "停電範圍：雲林縣斗南鎮中和路；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "雲林縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:40:00+08:00",
-      "ends_at": "2027-01-01T14:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-a04fb7a5dd26cfa77bec14ce",
-      "category": "預定停電",
-      "title": "預定停電｜台電雲林區營業處",
-      "summary": "停電範圍：雲林縣斗南鎮石龜溪段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "雲林縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:40:00+08:00",
-      "ends_at": "2027-01-01T14:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-a10acb2f4f679fa7075eee43",
-      "category": "預定停電",
-      "title": "預定停電｜台電高雄區營業處",
-      "summary": "停電範圍：高雄市三民區永年街；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "高雄市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:40:00+08:00",
-      "ends_at": "2027-01-01T13:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-b463ed6675669b0f96c57ce7",
-      "category": "預定停電",
-      "title": "預定停電｜台電雲林區營業處",
-      "summary": "停電範圍：雲林縣斗南鎮石溪里；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "雲林縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:40:00+08:00",
-      "ends_at": "2027-01-01T14:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-b5d84ad9f120a371de029d6d",
-      "category": "預定停電",
-      "title": "預定停電｜台電雲林區營業處",
-      "summary": "停電範圍：雲林縣斗南鎮石龜里；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "雲林縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:40:00+08:00",
-      "ends_at": "2027-01-01T14:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-babaa49cacf59b5828ac41c5",
-      "category": "預定停電",
-      "title": "預定停電｜台電雲林區營業處",
-      "summary": "停電範圍：雲林縣斗南鎮南生路；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "雲林縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:40:00+08:00",
-      "ends_at": "2027-01-01T14:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-d47c7e04b96940bed61d59c2",
-      "category": "預定停電",
-      "title": "預定停電｜台電高雄區營業處",
-      "summary": "停電範圍：高雄市三民區慶雲街；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "高雄市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:40:00+08:00",
-      "ends_at": "2027-01-01T13:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-dc2b2f558604070dabdf2c35",
-      "category": "預定停電",
-      "title": "預定停電｜台電高雄區營業處",
-      "summary": "停電範圍：高雄市三民區懷安街；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "高雄市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:40:00+08:00",
-      "ends_at": "2027-01-01T13:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-f78220e20ab9050461ecd0eb",
-      "category": "預定停電",
-      "title": "預定停電｜台電雲林區營業處",
-      "summary": "停電範圍：雲林縣斗南鎮光天路；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "雲林縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:40:00+08:00",
-      "ends_at": "2027-01-01T14:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-f7d02bc5bfcf4c0859b0591f",
-      "category": "預定停電",
-      "title": "預定停電｜台電雲林區營業處",
-      "summary": "停電範圍：雲林縣斗南鎮南榮路；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "雲林縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:40:00+08:00",
-      "ends_at": "2027-01-01T14:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-f96ebc494df6afc9dde58e0e",
-      "category": "預定停電",
-      "title": "預定停電｜台電雲林區營業處",
-      "summary": "停電範圍：雲林縣斗南鎮南興路；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "雲林縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T08:40:00+08:00",
-      "ends_at": "2027-01-01T14:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "water-76f2adc5eca9cfdc8bff9900",
-      "category": "預定停水",
-      "title": "停水通知｜桃園市新屋區",
-      "summary": "影響地區：桃園市/新屋區/大坡里、後庄里、槺榔里、永安里、深圳里、笨港里。共6個村里。；原因：[新屋區文大路與台15線交叉處漏水修理]",
-      "cities": [
-        "桃園市"
-      ],
-      "district": "新屋區",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣自來水公司",
-      "url": "https://data.gov.tw/dataset/6050"
-    },
-    {
-      "id": "power-01b262412c796ce6b845789f",
-      "category": "預定停電",
-      "title": "預定停電｜台電基隆區營業處",
-      "summary": "停電範圍：新北市平溪區灰；工作內容：改良工程；查詢電話：1911",
-      "cities": [
-        "新北市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-020ada6333abbc96b4ca1201",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮斗苑路３段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-0280c3508b055fd0f9c17bd5",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮新湖巷；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-03e38c01c0ed84236081a1ad",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮後厝里長春路；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-0478bbedccb07500c5f6b988",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮後厝里；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-07568d17b3b074534fc247ec",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮後厝里永豐一街；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-08223299726e0db7d6f41267",
-      "category": "預定停電",
-      "title": "預定停電｜台電台中區營業處",
-      "summary": "停電範圍：台中市沙鹿區錦華街；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "臺中市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-13d2ab460a79818766ad536c",
-      "category": "預定停電",
-      "title": "預定停電｜台電雲林區營業處",
-      "summary": "停電範圍：雲林縣土庫鎮崙內里；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "雲林縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-14ce8fdf436ffffc81737a65",
-      "category": "預定停電",
-      "title": "預定停電｜台電嘉義區營業處",
-      "summary": "停電範圍：嘉義縣民雄鄉福興村；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "嘉義縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-150d521acde03b3c8909d116",
-      "category": "預定停電",
-      "title": "預定停電｜台電嘉義區營業處",
-      "summary": "停電範圍：嘉義縣民雄鄉山中段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "嘉義縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-1563e731aff9625ec8bf5b62",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮儒林段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-15790590918ccf6687ebb686",
-      "category": "預定停電",
-      "title": "預定停電｜台電高雄區營業處",
-      "summary": "停電範圍：高雄市橋頭區芋林路；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "高雄市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T14:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-2310401b6f15ece9113d3de8",
-      "category": "預定停電",
-      "title": "預定停電｜台電基隆區營業處",
-      "summary": "停電範圍：新北市平溪區羌子坑；工作內容：改良工程；查詢電話：1911",
-      "cities": [
-        "新北市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-281a1a85d721abdbf0f5882f",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮永樂街；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-291cd22f40298851920c967e",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮新華巷；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-2a3e35cda358ac6061d49e7c",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮後厝里正知二街；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-2b2fd426f7df23143b10b5ff",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮新金巷；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-2c74cbce185021d8e1d656fe",
-      "category": "預定停電",
-      "title": "預定停電｜台電台南區營業處",
-      "summary": "停電範圍：台南市永康區富強路一段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-30d42edb9d9da311a23fbff0",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮後厝里永樂街；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-323c36987fb20bfc9e911ae1",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮斗苑路４段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-34ce6472d08fd208f151d4ba",
-      "category": "預定停電",
-      "title": "預定停電｜台電台南區營業處",
-      "summary": "停電範圍：台南市新市區新晶段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-352de6859183e0f214591284",
-      "category": "預定停電",
-      "title": "預定停電｜台電嘉義區營業處",
-      "summary": "停電範圍：嘉義縣民雄鄉北斗村；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "嘉義縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-38b7c960e0975c7888dea3a7",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮後厝里永順街；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-395c881c176ad684caecf8ae",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮永定街；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-3ba1d52b2a27e56c59c86c37",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮後厝里力行街；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-3ef086efd86c438d148164d0",
-      "category": "預定停電",
-      "title": "預定停電｜台電嘉義區營業處",
-      "summary": "停電範圍：嘉義縣民雄鄉山中村；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "嘉義縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-3f685216e1127930f2589c36",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮丈八斗段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-4071b6856ad3c19d40c2bc9c",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮犁頭厝段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-40cc515364c4826282877f90",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮後厝里新榮巷；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-45f30b8499ee40afc7cd46c0",
-      "category": "預定停電",
-      "title": "預定停電｜台電台南區營業處",
-      "summary": "停電範圍：台南市善化區曾文段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-49c2956cc190d533cc5d78fc",
-      "category": "預定停電",
-      "title": "預定停電｜台電雲林區營業處",
-      "summary": "停電範圍：雲林縣土庫鎮東平里；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "雲林縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-4cc81d279c274b533ccf4dfa",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮後厝里正知四街；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-4dd1f8e62f9b189c47f8e5cd",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮正知二街；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-4ee4b8c36783ace36c8d22bd",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮西斗里斗苑路三段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-5006a8265f3be90818e1fa50",
-      "category": "預定停電",
-      "title": "預定停電｜台電雲林區營業處",
-      "summary": "停電範圍：雲林縣土庫鎮西平里；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "雲林縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-5322b4bdf34a8800f2a3e715",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮後厝里太平路一段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-538a1b313c965b723cb6882c",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮後厝里景華街；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-59c2127500584e541c1301b8",
-      "category": "預定停電",
-      "title": "預定停電｜台電基隆區營業處",
-      "summary": "停電範圍：基隆市安樂區基金一路；工作內容：改良工程；查詢電話：1911",
-      "cities": [
-        "基隆市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-5b2f3da8180eaaa354016f5c",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮斗苑路四段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-5ed036ecbab0a748970b3604",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮信富街；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-61437016d00f431ec8cdd64c",
-      "category": "預定停電",
-      "title": "預定停電｜台電鳳山區營業處",
-      "summary": "停電範圍：高雄市大寮區華西路；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "高雄市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T15:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-61f938b9d5bdfcec94575f59",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮後厝里新華巷；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-6411ccd7e252b25c03f6ab26",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮五權街；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-6ea75a3902a35c3be01f2ebd",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮後厝里永豐二街；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-725f9673b405e6069055a804",
-      "category": "預定停電",
-      "title": "預定停電｜台電嘉義區營業處",
-      "summary": "停電範圍：嘉義縣民雄鄉中興街；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "嘉義縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-7413ec85311f9baf84071fa6",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮儒田段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-75b19535d908c8f82c0ae7e5",
-      "category": "預定停電",
-      "title": "預定停電｜台電台中區營業處",
-      "summary": "停電範圍：台中市潭子區潭陽路；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "臺中市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-77da45696e0ee88e18d14f9a",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮太平路；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-785a823812246e3c18981712",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮新丈八斗段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-79dfb2a4643f315a4a68a63f",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-79fc3ee78a06c40b1e44c2e3",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮後厝里吉昌二街；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-7b522c1ffbb7ba7150a3ea40",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮後厝段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-8819b2eaf7dda0f61f12acb1",
-      "category": "預定停電",
-      "title": "預定停電｜台電台南區營業處",
-      "summary": "停電範圍：台南市安南區工業五路；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T13:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-8a9f7455722cf1420e8edb97",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮太平路一段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-8c9c06f2c36c4b10292b154c",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮斗苑路三段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-8d7569b931a7abba482a5ba3",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮民安街；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-8f391b257928dbcd91f4d171",
-      "category": "預定停電",
-      "title": "預定停電｜台電基隆區營業處",
-      "summary": "停電範圍：新北市平溪區石硿子；工作內容：改良工程；查詢電話：1911",
-      "cities": [
-        "新北市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-924e9e5fb81350f9b1c5ddf1",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮後厝里三民路；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-941f2b6b741bb01e36f6438a",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮後厝里永定街；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-9478a017fe2e84a4c43fe93b",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮後厝里五權街；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-954040ee77e776f7ce7db301",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮儒德段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-955d167981db0d524064ecaf",
-      "category": "預定停電",
-      "title": "預定停電｜台電台南區營業處",
-      "summary": "停電範圍：台南市善化區溪美里溪尾；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-98e12fdbf8ede5c5cd39a02d",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮景華街；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-998be674e1bea5da81784c13",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮西斗里八間路；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-9a6dcdd514e2553d5c086413",
-      "category": "預定停電",
-      "title": "預定停電｜台電嘉義區營業處",
-      "summary": "停電範圍：嘉義縣民雄鄉牛稠溪段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "嘉義縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-9b19f65251de360d075dbbb8",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮再發路；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-9b20b99f03eb69cbcdde1252",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮後厝里斗苑路四段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-9bce8993e07a632a42af1145",
-      "category": "預定停電",
-      "title": "預定停電｜台電台中區營業處",
-      "summary": "停電範圍：台中市沙鹿區錦上街；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "臺中市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-9f1857e6316d617935a93b67",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮斗苑路；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-9f9e8bda06376257e205ad75",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮三民路；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-a9403a407120c5d85c555390",
-      "category": "預定停電",
-      "title": "預定停電｜台電嘉義區營業處",
-      "summary": "停電範圍：嘉義縣民雄鄉牛斗山段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "嘉義縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-acfbb57a9689221f106cd35c",
-      "category": "預定停電",
-      "title": "預定停電｜台電台中區營業處",
-      "summary": "停電範圍：台中市沙鹿區中山路；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "臺中市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-ad50b97cd761b8b3fb3393f1",
-      "category": "預定停電",
-      "title": "預定停電｜台電雲林區營業處",
-      "summary": "停電範圍：雲林縣土庫鎮北平里；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "雲林縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-b24e9a76f164aeebaf66e54e",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮西斗里；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-b8bfc333896f01731c7a4762",
-      "category": "預定停電",
-      "title": "預定停電｜台電基隆區營業處",
-      "summary": "停電範圍：新北市平溪區望古坑；工作內容：改良工程；查詢電話：1911",
-      "cities": [
-        "新北市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-b9314bc68b613262f90d79c6",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮後厝里永和街；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-be7841de013e6375c95b283d",
-      "category": "預定停電",
-      "title": "預定停電｜台電基隆區營業處",
-      "summary": "停電範圍：新北市平溪區平溪轄區；工作內容：改良工程；查詢電話：1911",
-      "cities": [
-        "新北市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-beb6c0c5f619cc14d55fe910",
-      "category": "預定停電",
-      "title": "預定停電｜台電嘉義區營業處",
-      "summary": "停電範圍：嘉義縣民雄鄉福興村牛稠溪；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "嘉義縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-c0e4bb10a8b216e5bd0051aa",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮後厝里正知三街；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-c547368256a74bbc03d04740",
-      "category": "預定停電",
-      "title": "預定停電｜台電基隆區營業處",
-      "summary": "停電範圍：新北市平溪區十分里；工作內容：改良工程；查詢電話：1911",
-      "cities": [
-        "新北市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-c54cca63e5e3055738e6ec2c",
-      "category": "預定停電",
-      "title": "預定停電｜台電基隆區營業處",
-      "summary": "停電範圍：新北市平溪區灰；工作內容：改良工程；查詢電話：1911",
-      "cities": [
-        "新北市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-c94d31c83aa08f99004e57fa",
-      "category": "預定停電",
-      "title": "預定停電｜台電台南區營業處",
-      "summary": "停電範圍：台南市永康區西勢段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-c9a33f7686ad6ade02947ec3",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮吉昌二街；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-ce103d5e57d734f80a69bf22",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮後厝里正知一街；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-ce836b07ecfc89b402090736",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮後厝里正光街；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-cf3ef7dc3e88660c32ab667a",
-      "category": "預定停電",
-      "title": "預定停電｜台電基隆區營業處",
-      "summary": "停電範圍：新北市平溪區望古里；工作內容：改良工程；查詢電話：1911",
-      "cities": [
-        "新北市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-d08a0baecae02bd1733124a5",
-      "category": "預定停電",
-      "title": "預定停電｜台電基隆區營業處",
-      "summary": "停電範圍：新北市平溪區石灼坑；工作內容：改良工程；查詢電話：1911",
-      "cities": [
-        "新北市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-d3c5ae55e0dd5af25a7e2087",
-      "category": "預定停電",
-      "title": "預定停電｜台電基隆區營業處",
-      "summary": "停電範圍：新北市平溪區南山坪；工作內容：改良工程；查詢電話：1911",
-      "cities": [
-        "新北市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-d6370c0339aebe8a83d224c8",
-      "category": "預定停電",
-      "title": "預定停電｜台電台南區營業處",
-      "summary": "停電範圍：台南市新市區紫楝路；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-d6d4e4e6678752904984e431",
-      "category": "預定停電",
-      "title": "預定停電｜台電嘉義區營業處",
-      "summary": "停電範圍：嘉義縣太保市東新段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "嘉義縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-daf432de4622cf14875e4d01",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮西斗里斗苑路二段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-db24616d387ce517e5926933",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮新後厝段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-dbb00b68b14827ba47f32ad2",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣芳苑鄉工業路；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-dc6d63a9dd2b764ddb30e050",
-      "category": "預定停電",
-      "title": "預定停電｜台電雲林區營業處",
-      "summary": "停電範圍：雲林縣土庫鎮馬光路；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "雲林縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-dedf62fe67383845bba57d75",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮西斗里斗苑路；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-e001de0752370476c6821fb7",
-      "category": "預定停電",
-      "title": "預定停電｜台電基隆區營業處",
-      "summary": "停電範圍：新北市平溪區嶺腳里；工作內容：改良工程；查詢電話：1911",
-      "cities": [
-        "新北市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-e106fcf695a01cd95dec30e4",
-      "category": "預定停電",
-      "title": "預定停電｜台電台南區營業處",
-      "summary": "停電範圍：台南市安南區科技三路；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T13:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-e3f04df11ff99bafcdfb152f",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮儒興段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-e98c9f76e177f1da641ec9f4",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮後厝里新湖巷；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-ea658be6e390ad4b34710abc",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮永和街；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-ece85f1c6e056ea07ea0404e",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮後厝里永豐三街；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-ef5c8f3301e3bf4ad07f5e58",
-      "category": "預定停電",
-      "title": "預定停電｜台電台中區營業處",
-      "summary": "停電範圍：台中市沙鹿區成衣段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "臺中市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-f07393a09d4e6f8282344caa",
-      "category": "預定停電",
-      "title": "預定停電｜台電基隆區營業處",
-      "summary": "停電範圍：新北市平溪區南山里；工作內容：改良工程；查詢電話：1911",
-      "cities": [
-        "新北市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-f09f777d19c27b173c38dc54",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮後厝里斗苑路三段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-f0d16696f75cd5f931e987d8",
-      "category": "預定停電",
-      "title": "預定停電｜台電嘉義區營業處",
-      "summary": "停電範圍：嘉義縣民雄鄉福興段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "嘉義縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-f19245a2a2f8d5fc61d5bf88",
-      "category": "預定停電",
-      "title": "預定停電｜台電基隆區營業處",
-      "summary": "停電範圍：新北市平溪區；工作內容：改良工程；查詢電話：1911",
-      "cities": [
-        "新北市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-f2dba5bdc20015ae8145fdab",
-      "category": "預定停電",
-      "title": "預定停電｜台電嘉義區營業處",
-      "summary": "停電範圍：嘉義縣民雄鄉牛稠溪；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "嘉義縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-f31dc411a4b2716f4dbcb2e0",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮山寮段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-f6994c7d5a530292d4120088",
-      "category": "預定停電",
-      "title": "預定停電｜台電嘉義區營業處",
-      "summary": "停電範圍：嘉義縣民雄鄉山中村牛斗山；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "嘉義縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-f6ea1f1f4c279b887b67cc33",
-      "category": "預定停電",
-      "title": "預定停電｜台電鳳山區營業處",
-      "summary": "停電範圍：高雄市大寮區莒光二街；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "高雄市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T15:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-f80b90eac065c0c9c45082af",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮後厝里信富街；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-f8fc840716bd3c03a846a839",
-      "category": "預定停電",
-      "title": "預定停電｜台電基隆區營業處",
-      "summary": "停電範圍：新北市平溪區靜安路三段；工作內容：改良工程；查詢電話：1911",
-      "cities": [
-        "新北市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-f9cac395869d20696b6b9937",
-      "category": "預定停電",
-      "title": "預定停電｜台電雲林區營業處",
-      "summary": "停電範圍：雲林縣土庫鎮馬公厝段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "雲林縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-fc137072798cb988c418f747",
-      "category": "預定停電",
-      "title": "預定停電｜台電台南區營業處",
-      "summary": "停電範圍：台南市安南區科技五路；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T13:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-fec6f3bf1ef32528747f65f8",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮長春路；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-ff0364be62cf1701c7355181",
-      "category": "預定停電",
-      "title": "預定停電｜台電彰化區營業處",
-      "summary": "停電範圍：彰化縣二林鎮力行街；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:00:00+08:00",
-      "ends_at": "2027-01-01T12:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "water-819b6fd7b3ae78ae74f83555",
-      "category": "預定停水",
-      "title": "停水通知｜高雄市田寮區",
-      "summary": "影響地區：高雄市/田寮區/三和里、西德里。共2個村里。；原因：[田寮區西德路糖廠巷27號前破管搶修]",
-      "cities": [
-        "高雄市"
-      ],
-      "district": "田寮區",
-      "starts_at": "2027-01-01T09:12:00+08:00",
-      "ends_at": "2027-01-01T14:30:00+08:00",
-      "source": "台灣自來水公司",
-      "url": "https://data.gov.tw/dataset/6050"
-    },
-    {
-      "id": "water-5ef6fe10d3ce9146d7c0abc4",
-      "category": "預定停水",
-      "title": "停水通知｜臺中市太平區",
-      "summary": "影響地區：未提供；原因：未提供",
-      "cities": [
-        "臺中市"
-      ],
-      "district": "太平區",
-      "starts_at": "2027-01-01T09:30:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣自來水公司",
-      "url": "https://data.gov.tw/dataset/6050"
-    },
-    {
-      "id": "power-dc6dad6573408268b22b8159",
-      "category": "預定停電",
-      "title": "預定停電｜台電台中區營業處",
-      "summary": "停電範圍：台中市西屯區工業區二路；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "臺中市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T09:30:00+08:00",
-      "ends_at": "2027-01-01T15:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "water-220d805f6c7768a01531d8e7",
-      "category": "預定停水",
-      "title": "停水通知｜新北市土城區",
-      "summary": "影響地區：新北市/土城區/中洲路12巷30~50號、中央路四段206巷；原因：[自來水管線汰換工程。]",
-      "cities": [
-        "新北市"
-      ],
-      "district": "土城區",
-      "starts_at": "2027-01-01T10:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣自來水公司",
-      "url": "https://data.gov.tw/dataset/6050"
-    },
-    {
-      "id": "power-7cc95c08d08aa55f3d924b7a",
-      "category": "預定停電",
-      "title": "預定停電｜台電台南區營業處",
-      "summary": "停電範圍：台南市歸仁區中山路一段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T10:00:00+08:00",
-      "ends_at": "2027-01-01T12:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "water-08a8d115f4f47baa34a6f667",
-      "category": "預定停水",
-      "title": "停水通知｜新北市板橋區",
-      "summary": "影響地區：板橋區中山路一段206巷及板新路93、117巷（以上含巷弄）；原因：[板橋區中山路一段206巷汰換工程]",
-      "cities": [
-        "新北市"
-      ],
-      "district": "板橋區",
-      "starts_at": "2027-01-01T10:30:00+08:00",
-      "ends_at": "2027-01-01T15:00:00+08:00",
-      "source": "台灣自來水公司",
-      "url": "https://data.gov.tw/dataset/6050"
-    },
-    {
-      "id": "power-168a3522fbd5cf8e4b3ae159",
-      "category": "預定停電",
-      "title": "預定停電｜台電台南區營業處",
-      "summary": "停電範圍：台南市安南區東和段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T10:30:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-8fbb0a7e250334d6c2351538",
-      "category": "預定停電",
-      "title": "預定停電｜台電台南區營業處",
-      "summary": "停電範圍：台南市安南區長和路一段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T10:30:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "alert-4a91b573e3e210dfae41e40e",
-      "category": "天氣警示",
-      "title": "陸上強風特報(黃色燈號)",
-      "summary": "東北風明顯偏強，1日上午至2日晚上新北市、桃園市、新竹市、新竹縣、苗栗縣、臺中市、彰化縣、雲林縣、嘉義縣、臺南市、屏東縣、臺東縣(含蘭嶼、綠島)、澎湖縣、連江縣局部地區有平均風6級以上或陣風8級以上發生的機率(黃色燈號)，請注意。",
-      "cities": [
-        "新北市",
-        "桃園市",
-        "新竹市",
-        "新竹縣",
-        "苗栗縣",
-        "臺中市",
-        "彰化縣",
-        "雲林縣",
-        "嘉義縣",
-        "臺南市",
-        "屏東縣",
-        "臺東縣",
-        "澎湖縣",
-        "連江縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T10:34:00+08:00",
-      "ends_at": "2027-01-02T23:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/",
-      "api_id": "W-C0033-006"
-    },
-    {
-      "id": "water-6a9e127e755431debe4fcd83",
-      "category": "預定停水",
-      "title": "停水通知｜新北市淡水區",
-      "summary": "影響地區：未提供；原因：未提供",
-      "cities": [
-        "新北市"
-      ],
-      "district": "淡水區",
-      "starts_at": "2027-01-01T10:35:00+08:00",
-      "ends_at": "2027-01-01T14:00:00+08:00",
-      "source": "台灣自來水公司",
-      "url": "https://data.gov.tw/dataset/6050"
-    },
-    {
-      "id": "weather-0ab7e417f1da62c28a7bffb9",
-      "category": "天氣預報",
-      "title": "嘉義縣天氣｜晴時多雲",
-      "summary": "氣溫 16～19°C，降雨機率 10%。",
-      "cities": [
-        "嘉義縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T12:00:00+08:00",
-      "ends_at": "2027-01-01T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-0b252ed64b4d1991e098a6ea",
-      "category": "天氣預報",
-      "title": "臺南市天氣｜晴時多雲",
-      "summary": "氣溫 17～20°C，降雨機率 0%。",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T12:00:00+08:00",
-      "ends_at": "2027-01-01T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-1617a25fd0597b7d381ab9a1",
-      "category": "天氣預報",
-      "title": "屏東縣天氣｜多雲時晴",
-      "summary": "氣溫 21～24°C，降雨機率 0%。",
-      "cities": [
-        "屏東縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T12:00:00+08:00",
-      "ends_at": "2027-01-01T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-1cbb528ebc22058acdf42e19",
-      "category": "天氣預報",
-      "title": "嘉義市天氣｜多雲時晴",
-      "summary": "氣溫 16～20°C，降雨機率 10%。",
-      "cities": [
-        "嘉義市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T12:00:00+08:00",
-      "ends_at": "2027-01-01T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-216a1a5054da70970a3b8f5b",
-      "category": "天氣預報",
-      "title": "宜蘭縣天氣｜陰天",
-      "summary": "氣溫 13～13°C，降雨機率 20%。",
-      "cities": [
-        "宜蘭縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T12:00:00+08:00",
-      "ends_at": "2027-01-01T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-272f9c8491f773c066ea72ce",
-      "category": "天氣預報",
-      "title": "金門縣天氣｜晴時多雲",
-      "summary": "氣溫 12～13°C，降雨機率 0%。",
-      "cities": [
-        "金門縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T12:00:00+08:00",
-      "ends_at": "2027-01-01T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-33e48a06cf27a57dcb83cea8",
-      "category": "天氣預報",
-      "title": "澎湖縣天氣｜陰天",
-      "summary": "氣溫 16～18°C，降雨機率 10%。",
-      "cities": [
-        "澎湖縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T12:00:00+08:00",
-      "ends_at": "2027-01-01T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-3d23ad21d9634077bcbc1831",
-      "category": "天氣預報",
-      "title": "新竹市天氣｜陰天",
-      "summary": "氣溫 12～13°C，降雨機率 20%。",
-      "cities": [
-        "新竹市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T12:00:00+08:00",
-      "ends_at": "2027-01-01T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-515250479497cc5adf8d5bf1",
-      "category": "天氣預報",
-      "title": "桃園市天氣｜陰天",
-      "summary": "氣溫 12～12°C，降雨機率 20%。",
-      "cities": [
-        "桃園市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T12:00:00+08:00",
-      "ends_at": "2027-01-01T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-51ca190ed1ffa4baf7cba7cb",
-      "category": "天氣預報",
-      "title": "連江縣天氣｜晴時多雲",
-      "summary": "氣溫 9～10°C，降雨機率 0%。",
-      "cities": [
-        "連江縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T12:00:00+08:00",
-      "ends_at": "2027-01-01T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-52fccd2c9e6b74297caf54d2",
-      "category": "天氣預報",
-      "title": "基隆市天氣｜陰短暫雨",
-      "summary": "氣溫 12～13°C，降雨機率 80%。",
-      "cities": [
-        "基隆市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T12:00:00+08:00",
-      "ends_at": "2027-01-01T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-63e3be3c48c4ff16d380f571",
-      "category": "天氣預報",
-      "title": "臺東縣天氣｜陰時多雲",
-      "summary": "氣溫 18～20°C，降雨機率 20%。",
-      "cities": [
-        "臺東縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T12:00:00+08:00",
-      "ends_at": "2027-01-01T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-681df3c6557519529be52328",
-      "category": "天氣預報",
-      "title": "苗栗縣天氣｜多雲",
-      "summary": "氣溫 11～14°C，降雨機率 20%。",
-      "cities": [
-        "苗栗縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T12:00:00+08:00",
-      "ends_at": "2027-01-01T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-7423545a6a25a8675ab0b87e",
-      "category": "天氣預報",
-      "title": "新北市天氣｜陰短暫雨",
-      "summary": "氣溫 12～13°C，降雨機率 30%。",
-      "cities": [
-        "新北市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T12:00:00+08:00",
-      "ends_at": "2027-01-01T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-80a6facf0d04849bee07d2c0",
-      "category": "天氣預報",
-      "title": "雲林縣天氣｜晴時多雲",
-      "summary": "氣溫 16～19°C，降雨機率 10%。",
-      "cities": [
-        "雲林縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T12:00:00+08:00",
-      "ends_at": "2027-01-01T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-87ad24b56185de85ae9a7eb1",
-      "category": "天氣預報",
-      "title": "南投縣天氣｜晴時多雲",
-      "summary": "氣溫 16～19°C，降雨機率 10%。",
-      "cities": [
-        "南投縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T12:00:00+08:00",
-      "ends_at": "2027-01-01T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-a9d67fddabe7003157453f6c",
-      "category": "天氣預報",
-      "title": "臺中市天氣｜晴時多雲",
-      "summary": "氣溫 16～19°C，降雨機率 10%。",
-      "cities": [
-        "臺中市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T12:00:00+08:00",
-      "ends_at": "2027-01-01T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-b6ca145f24c801b623e2b5a1",
-      "category": "天氣預報",
-      "title": "臺北市天氣｜陰短暫雨",
-      "summary": "氣溫 12～13°C，降雨機率 30%。",
-      "cities": [
-        "臺北市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T12:00:00+08:00",
-      "ends_at": "2027-01-01T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-bffb2e4425f457fbdfb1ffa2",
-      "category": "天氣預報",
-      "title": "高雄市天氣｜多雲時晴",
-      "summary": "氣溫 21～23°C，降雨機率 0%。",
-      "cities": [
-        "高雄市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T12:00:00+08:00",
-      "ends_at": "2027-01-01T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-c37261ab0751428a08603082",
-      "category": "天氣預報",
-      "title": "花蓮縣天氣｜陰天",
-      "summary": "氣溫 16～18°C，降雨機率 20%。",
-      "cities": [
-        "花蓮縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T12:00:00+08:00",
-      "ends_at": "2027-01-01T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-e8451976c564f225268c2dd5",
-      "category": "天氣預報",
-      "title": "彰化縣天氣｜晴時多雲",
-      "summary": "氣溫 15～18°C，降雨機率 10%。",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T12:00:00+08:00",
-      "ends_at": "2027-01-01T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-ece08015766f681bac24ee1b",
-      "category": "天氣預報",
-      "title": "新竹縣天氣｜陰天",
-      "summary": "氣溫 12～13°C，降雨機率 20%。",
-      "cities": [
-        "新竹縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T12:00:00+08:00",
-      "ends_at": "2027-01-01T18:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "power-1e5f446b800abdd0cd886e52",
-      "category": "預定停電",
-      "title": "預定停電｜台電台南區營業處",
-      "summary": "停電範圍：台南市關廟區關廟里；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T13:00:00+08:00",
-      "ends_at": "2027-01-01T16:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-43c8d81ccd00e367fa3af4d0",
-      "category": "預定停電",
-      "title": "預定停電｜台電台南區營業處",
-      "summary": "停電範圍：台南市關廟區大仁街；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T13:00:00+08:00",
-      "ends_at": "2027-01-01T16:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-449f1f75db5111e744c281dc",
-      "category": "預定停電",
-      "title": "預定停電｜台電台南區營業處",
-      "summary": "停電範圍：台南市關廟區民生街；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T13:00:00+08:00",
-      "ends_at": "2027-01-01T16:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-63d4ea74a150f8f5ac8727bb",
-      "category": "預定停電",
-      "title": "預定停電｜台電台南區營業處",
-      "summary": "停電範圍：台南市關廟區中山路二段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T13:00:00+08:00",
-      "ends_at": "2027-01-01T16:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-c3f33e5285c992f07a910e2c",
-      "category": "預定停電",
-      "title": "預定停電｜台電台南區營業處",
-      "summary": "停電範圍：台南市關廟區五甲段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T13:00:00+08:00",
-      "ends_at": "2027-01-01T16:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-e638dd9a21f479484ad9f913",
-      "category": "預定停電",
-      "title": "預定停電｜台電台南區營業處",
-      "summary": "停電範圍：台南市關廟區文化街；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T13:00:00+08:00",
-      "ends_at": "2027-01-01T16:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-04ec6d62d47f799411682464",
-      "category": "預定停電",
-      "title": "預定停電｜台電雲林區營業處",
-      "summary": "停電範圍：雲林縣元長鄉山茂段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "雲林縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T13:30:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-4a02ed45828f3605d1fb5476",
-      "category": "預定停電",
-      "title": "預定停電｜台電雲林區營業處",
-      "summary": "停電範圍：雲林縣元長鄉青山段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "雲林縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T13:30:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-5c77faf4b396ced3d04f0265",
-      "category": "預定停電",
-      "title": "預定停電｜台電雲林區營業處",
-      "summary": "停電範圍：雲林縣元長鄉古松路；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "雲林縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T13:30:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-9329fc963728b7a42ce589c4",
-      "category": "預定停電",
-      "title": "預定停電｜台電雲林區營業處",
-      "summary": "停電範圍：雲林縣元長鄉山內村；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "雲林縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T13:30:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-bdabf3ad938648889de46de2",
-      "category": "預定停電",
-      "title": "預定停電｜台電雲林區營業處",
-      "summary": "停電範圍：雲林縣元長鄉山內段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "雲林縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T13:30:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-cceebd2e063087453855b236",
-      "category": "預定停電",
-      "title": "預定停電｜台電雲林區營業處",
-      "summary": "停電範圍：雲林縣元長鄉山子內段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "雲林縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T13:30:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-2e58534e74ea9c9cadacc14f",
-      "category": "預定停電",
-      "title": "預定停電｜台電嘉義區營業處",
-      "summary": "停電範圍：嘉義縣東石鄉栗子崙段東崙小段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "嘉義縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T14:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-79d6359b5bcd8843b5d84933",
-      "category": "預定停電",
-      "title": "預定停電｜台電高雄區營業處",
-      "summary": "停電範圍：高雄市燕巢區寶頂巷；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "高雄市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T14:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-ea40ec15df64ba74e53fbd32",
-      "category": "預定停電",
-      "title": "預定停電｜台電嘉義區營業處",
-      "summary": "停電範圍：嘉義縣東石鄉栗子崙段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "嘉義縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T14:00:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-54b12a0096e4dc8a0f83ce33",
-      "category": "預定停電",
-      "title": "預定停電｜台電台南區營業處",
-      "summary": "停電範圍：台南市關廟區保東路；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T15:30:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-954f47e088c05bfbcb2e3ff1",
-      "category": "預定停電",
-      "title": "預定停電｜台電台南區營業處",
-      "summary": "停電範圍：台南市關廟區埤頭段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T15:30:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-ce6dc4d116c4dabb059499a0",
-      "category": "預定停電",
-      "title": "預定停電｜台電台南區營業處",
-      "summary": "停電範圍：台南市關廟區埤子頭段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T15:30:00+08:00",
-      "ends_at": "2027-01-01T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "weather-0194d61ab85956dfe59720dd",
-      "category": "天氣預報",
-      "title": "桃園市天氣｜陰短暫雨",
-      "summary": "氣溫 12～12°C，降雨機率 50%。",
-      "cities": [
-        "桃園市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T18:00:00+08:00",
-      "ends_at": "2027-01-02T06:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-0b625f39050e5c2c865e32bf",
-      "category": "天氣預報",
-      "title": "新北市天氣｜陰短暫雨",
-      "summary": "氣溫 12～13°C，降雨機率 70%。",
-      "cities": [
-        "新北市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T18:00:00+08:00",
-      "ends_at": "2027-01-02T06:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-162b166cea2680ee95883688",
-      "category": "天氣預報",
-      "title": "苗栗縣天氣｜多雲時晴",
-      "summary": "氣溫 11～12°C，降雨機率 20%。",
-      "cities": [
-        "苗栗縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T18:00:00+08:00",
-      "ends_at": "2027-01-02T06:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-205d97cee8d97a26922332b1",
-      "category": "天氣預報",
-      "title": "雲林縣天氣｜多雲時晴",
-      "summary": "氣溫 13～16°C，降雨機率 20%。",
-      "cities": [
-        "雲林縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T18:00:00+08:00",
-      "ends_at": "2027-01-02T06:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-36f87c17cfecb5fd3c55d9cb",
-      "category": "天氣預報",
-      "title": "宜蘭縣天氣｜陰天",
-      "summary": "氣溫 13～14°C，降雨機率 20%。",
-      "cities": [
-        "宜蘭縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T18:00:00+08:00",
-      "ends_at": "2027-01-02T06:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-3a414536f8b55f64ecca2a51",
-      "category": "天氣預報",
-      "title": "南投縣天氣｜陰時多雲",
-      "summary": "氣溫 13～16°C，降雨機率 20%。",
-      "cities": [
-        "南投縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T18:00:00+08:00",
-      "ends_at": "2027-01-02T06:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-4893708d265c5557ffcc2647",
-      "category": "天氣預報",
-      "title": "臺北市天氣｜陰短暫雨",
-      "summary": "氣溫 13～13°C，降雨機率 60%。",
-      "cities": [
-        "臺北市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T18:00:00+08:00",
-      "ends_at": "2027-01-02T06:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-48dedf4c33cb69bf9c9964dc",
-      "category": "天氣預報",
-      "title": "臺中市天氣｜多雲時晴",
-      "summary": "氣溫 13～16°C，降雨機率 20%。",
-      "cities": [
-        "臺中市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T18:00:00+08:00",
-      "ends_at": "2027-01-02T06:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-61268f40396bc3b1458d50f4",
-      "category": "天氣預報",
-      "title": "臺東縣天氣｜陰時多雲",
-      "summary": "氣溫 16～18°C，降雨機率 20%。",
-      "cities": [
-        "臺東縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T18:00:00+08:00",
-      "ends_at": "2027-01-02T06:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-6c701a37770c049f4fb280a3",
-      "category": "天氣預報",
-      "title": "基隆市天氣｜陰短暫雨",
-      "summary": "氣溫 12～12°C，降雨機率 80%。",
-      "cities": [
-        "基隆市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T18:00:00+08:00",
-      "ends_at": "2027-01-02T06:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-7165dfab158dfbc0d0fe4f67",
-      "category": "天氣預報",
-      "title": "新竹縣天氣｜多雲時晴",
-      "summary": "氣溫 12～12°C，降雨機率 20%。",
-      "cities": [
-        "新竹縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T18:00:00+08:00",
-      "ends_at": "2027-01-02T06:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-7a36ad69823eb9c66cb380f2",
-      "category": "天氣預報",
-      "title": "花蓮縣天氣｜陰天",
-      "summary": "氣溫 15～16°C，降雨機率 20%。",
-      "cities": [
-        "花蓮縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T18:00:00+08:00",
-      "ends_at": "2027-01-02T06:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-83b1d1261ef1e0744b176a87",
-      "category": "天氣預報",
-      "title": "澎湖縣天氣｜陰時多雲",
-      "summary": "氣溫 15～16°C，降雨機率 20%。",
-      "cities": [
-        "澎湖縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T18:00:00+08:00",
-      "ends_at": "2027-01-02T06:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-89d0d18ca8f08d5400857db8",
-      "category": "天氣預報",
-      "title": "新竹市天氣｜多雲時晴",
-      "summary": "氣溫 12～12°C，降雨機率 20%。",
-      "cities": [
-        "新竹市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T18:00:00+08:00",
-      "ends_at": "2027-01-02T06:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-9b8e8b0e987e15f54f7873a2",
-      "category": "天氣預報",
-      "title": "連江縣天氣｜晴時多雲",
-      "summary": "氣溫 9～9°C，降雨機率 10%。",
-      "cities": [
-        "連江縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T18:00:00+08:00",
-      "ends_at": "2027-01-02T06:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-a456f4c5583095676e5ba5bd",
-      "category": "天氣預報",
-      "title": "彰化縣天氣｜多雲時晴",
-      "summary": "氣溫 13～15°C，降雨機率 20%。",
-      "cities": [
-        "彰化縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T18:00:00+08:00",
-      "ends_at": "2027-01-02T06:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-a734b1b5f435204ac9e3769e",
-      "category": "天氣預報",
-      "title": "嘉義縣天氣｜多雲時晴",
-      "summary": "氣溫 14～16°C，降雨機率 10%。",
-      "cities": [
-        "嘉義縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T18:00:00+08:00",
-      "ends_at": "2027-01-02T06:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-a9e4e5fec63dd98f8e2dcba2",
-      "category": "天氣預報",
-      "title": "高雄市天氣｜晴時多雲",
-      "summary": "氣溫 16～21°C，降雨機率 10%。",
-      "cities": [
-        "高雄市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T18:00:00+08:00",
-      "ends_at": "2027-01-02T06:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-b9b31c6531e440f74956fa21",
-      "category": "天氣預報",
-      "title": "屏東縣天氣｜陰時多雲",
-      "summary": "氣溫 16～21°C，降雨機率 0%。",
-      "cities": [
-        "屏東縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T18:00:00+08:00",
-      "ends_at": "2027-01-02T06:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-dc68532ecc1d279138d2d39e",
-      "category": "天氣預報",
-      "title": "臺南市天氣｜多雲",
-      "summary": "氣溫 14～17°C，降雨機率 0%。",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T18:00:00+08:00",
-      "ends_at": "2027-01-02T06:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-e5b64eee0163f75704e2ed8e",
-      "category": "天氣預報",
-      "title": "嘉義市天氣｜多雲時陰",
-      "summary": "氣溫 13～16°C，降雨機率 10%。",
-      "cities": [
-        "嘉義市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T18:00:00+08:00",
-      "ends_at": "2027-01-02T06:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "weather-fb99aba2484d2429e14d66ef",
-      "category": "天氣預報",
-      "title": "金門縣天氣｜晴時多雲",
-      "summary": "氣溫 9～12°C，降雨機率 20%。",
-      "cities": [
-        "金門縣"
-      ],
-      "district": "",
-      "starts_at": "2027-01-01T18:00:00+08:00",
-      "ends_at": "2027-01-02T06:00:00+08:00",
-      "source": "中央氣象署",
-      "url": "https://www.cwa.gov.tw/"
-    },
-    {
-      "id": "power-05e3bccf474f30cb5025f255",
-      "category": "預定停電",
-      "title": "預定停電｜台電桃園區營業處",
-      "summary": "停電範圍：桃園市蘆竹區源福一街；工作內容：高壓線路改善；查詢電話：1911",
-      "cities": [
-        "桃園市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-02T00:00:00+08:00",
-      "ends_at": "2027-01-02T05:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-13b86bb650ae703fa80d35b5",
-      "category": "預定停電",
-      "title": "預定停電｜台電桃園區營業處",
-      "summary": "停電範圍：桃園市楊梅區楊富段；工作內容：高壓線路改善；查詢電話：1911",
-      "cities": [
-        "桃園市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-02T00:00:00+08:00",
-      "ends_at": "2027-01-02T05:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-41f0e40ff03384dcc462e64d",
-      "category": "預定停電",
-      "title": "預定停電｜台電桃園區營業處",
-      "summary": "停電範圍：桃園市楊梅區伯公岡段；工作內容：高壓線路改善；查詢電話：1911",
-      "cities": [
-        "桃園市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-02T00:00:00+08:00",
-      "ends_at": "2027-01-02T05:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-4ae506912cda5332531d98fd",
-      "category": "預定停電",
-      "title": "預定停電｜台電桃園區營業處",
-      "summary": "停電範圍：桃園市楊梅區富豊里；工作內容：高壓線路改善；查詢電話：1911",
-      "cities": [
-        "桃園市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-02T00:00:00+08:00",
-      "ends_at": "2027-01-02T05:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-5024c73a9bebcb499e807d79",
-      "category": "預定停電",
-      "title": "預定停電｜台電桃園區營業處",
-      "summary": "停電範圍：桃園市楊梅區富豐三路一段；工作內容：高壓線路改善；查詢電話：1911",
-      "cities": [
-        "桃園市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-02T00:00:00+08:00",
-      "ends_at": "2027-01-02T05:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-544f1ad7d2ff4b6c30857f83",
-      "category": "預定停電",
-      "title": "預定停電｜台電桃園區營業處",
-      "summary": "停電範圍：桃園市蘆竹區坑子口段；工作內容：高壓線路改善；查詢電話：1911",
-      "cities": [
-        "桃園市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-02T00:00:00+08:00",
-      "ends_at": "2027-01-02T05:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-5a9e71641674209a24e14ee3",
-      "category": "預定停電",
-      "title": "預定停電｜台電桃園區營業處",
-      "summary": "停電範圍：桃園市楊梅區楊湖路二段；工作內容：高壓線路改善；查詢電話：1911",
-      "cities": [
-        "桃園市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-02T00:00:00+08:00",
-      "ends_at": "2027-01-02T05:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-6200e247f864dbe276115fb1",
-      "category": "預定停電",
-      "title": "預定停電｜台電桃園區營業處",
-      "summary": "停電範圍：桃園市蘆竹區坑口里；工作內容：高壓線路改善；查詢電話：1911",
-      "cities": [
-        "桃園市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-02T00:00:00+08:00",
-      "ends_at": "2027-01-02T05:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-64c716359bf8cc9d8116edd6",
-      "category": "預定停電",
-      "title": "預定停電｜台電桃園區營業處",
-      "summary": "停電範圍：桃園市楊梅區富岡里；工作內容：高壓線路改善；查詢電話：1911",
-      "cities": [
-        "桃園市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-02T00:00:00+08:00",
-      "ends_at": "2027-01-02T05:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-660f8d746db4cace3c91b6c8",
-      "category": "預定停電",
-      "title": "預定停電｜台電桃園區營業處",
-      "summary": "停電範圍：桃園市楊梅區富岡段；工作內容：高壓線路改善；查詢電話：1911",
-      "cities": [
-        "桃園市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-02T00:00:00+08:00",
-      "ends_at": "2027-01-02T05:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-78cddb63e9001c4ff501733f",
-      "category": "預定停電",
-      "title": "預定停電｜台電桃園區營業處",
-      "summary": "停電範圍：桃園市楊梅區楊湖路三段；工作內容：高壓線路改善；查詢電話：1911",
-      "cities": [
-        "桃園市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-02T00:00:00+08:00",
-      "ends_at": "2027-01-02T05:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-810c37709d20fd825d26f8d6",
-      "category": "預定停電",
-      "title": "預定停電｜台電桃園區營業處",
-      "summary": "停電範圍：桃園市楊梅區上湖里；工作內容：高壓線路改善；查詢電話：1911",
-      "cities": [
-        "桃園市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-02T00:00:00+08:00",
-      "ends_at": "2027-01-02T05:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-87bb28ff1b5fc9a7bf29fd9b",
-      "category": "預定停電",
-      "title": "預定停電｜台電桃園區營業處",
-      "summary": "停電範圍：桃園市蘆竹區坑口；工作內容：高壓線路改善；查詢電話：1911",
-      "cities": [
-        "桃園市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-02T00:00:00+08:00",
-      "ends_at": "2027-01-02T05:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-891ed5e0a7247a6820d791a3",
-      "category": "預定停電",
-      "title": "預定停電｜台電桃園區營業處",
-      "summary": "停電範圍：桃園市蘆竹區海湖里；工作內容：高壓線路改善；查詢電話：1911",
-      "cities": [
-        "桃園市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-02T00:00:00+08:00",
-      "ends_at": "2027-01-02T05:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-90ba834895aa4a45c0420154",
-      "category": "預定停電",
-      "title": "預定停電｜台電桃園區營業處",
-      "summary": "停電範圍：桃園市楊梅區富岡里伯公岡；工作內容：高壓線路改善；查詢電話：1911",
-      "cities": [
-        "桃園市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-02T00:00:00+08:00",
-      "ends_at": "2027-01-02T05:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-c0811692624e9b9fb6633d1a",
-      "category": "預定停電",
-      "title": "預定停電｜台電桃園區營業處",
-      "summary": "停電範圍：桃園市楊梅區上湖一路；工作內容：高壓線路改善；查詢電話：1911",
-      "cities": [
-        "桃園市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-02T00:00:00+08:00",
-      "ends_at": "2027-01-02T05:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-c9e0ed1139c1222779369f7f",
-      "category": "預定停電",
-      "title": "預定停電｜台電桃園區營業處",
-      "summary": "停電範圍：桃園市楊梅區台３１線；工作內容：高壓線路改善；查詢電話：1911",
-      "cities": [
-        "桃園市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-02T00:00:00+08:00",
-      "ends_at": "2027-01-02T05:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-d012dcf784c0e2a2d503c2d2",
-      "category": "預定停電",
-      "title": "預定停電｜台電桃園區營業處",
-      "summary": "停電範圍：桃園市楊梅區民安路；工作內容：高壓線路改善；查詢電話：1911",
-      "cities": [
-        "桃園市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-02T00:00:00+08:00",
-      "ends_at": "2027-01-02T05:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-d2133deacf80518bda6dca75",
-      "category": "預定停電",
-      "title": "預定停電｜台電桃園區營業處",
-      "summary": "停電範圍：桃園市楊梅區上湖段；工作內容：高壓線路改善；查詢電話：1911",
-      "cities": [
-        "桃園市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-02T00:00:00+08:00",
-      "ends_at": "2027-01-02T05:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-e4aa7977a8998ef706a52fd0",
-      "category": "預定停電",
-      "title": "預定停電｜台電桃園區營業處",
-      "summary": "停電範圍：桃園市蘆竹區海山路一段；工作內容：高壓線路改善；查詢電話：1911",
-      "cities": [
-        "桃園市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-02T00:00:00+08:00",
-      "ends_at": "2027-01-02T05:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-eaa9a8e3f50c728cc26dd711",
-      "category": "預定停電",
-      "title": "預定停電｜台電桃園區營業處",
-      "summary": "停電範圍：桃園市楊梅區三湖里；工作內容：高壓線路改善；查詢電話：1911",
-      "cities": [
-        "桃園市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-02T00:00:00+08:00",
-      "ends_at": "2027-01-02T05:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
     },
     {
       "id": "weather-089a48a5dadd48cb5b4287b1",
@@ -5142,8 +32,8 @@
     {
       "id": "weather-0dbcb4604d592905a41f5dfe",
       "category": "天氣預報",
-      "title": "彰化縣天氣｜多雲時晴",
-      "summary": "氣溫 13～17°C，降雨機率 20%。",
+      "title": "彰化縣天氣｜多雲短暫雨",
+      "summary": "氣溫 13～17°C，降雨機率 30%。",
       "cities": [
         "彰化縣"
       ],
@@ -5157,7 +47,7 @@
       "id": "weather-0e5ca8e6a7adff26f12edc65",
       "category": "天氣預報",
       "title": "屏東縣天氣｜多雲",
-      "summary": "氣溫 16～21°C，降雨機率 10%。",
+      "summary": "氣溫 17～22°C，降雨機率 20%。",
       "cities": [
         "屏東縣"
       ],
@@ -5171,7 +61,7 @@
       "id": "weather-115b29c31f6b747376e6b1b6",
       "category": "天氣預報",
       "title": "澎湖縣天氣｜多雲時晴",
-      "summary": "氣溫 15～17°C，降雨機率 20%。",
+      "summary": "氣溫 16～17°C，降雨機率 20%。",
       "cities": [
         "澎湖縣"
       ],
@@ -5199,7 +89,7 @@
       "id": "weather-265d4b3237565a99da22d0bd",
       "category": "天氣預報",
       "title": "基隆市天氣｜陰短暫雨",
-      "summary": "氣溫 12～14°C，降雨機率 80%。",
+      "summary": "氣溫 12～14°C，降雨機率 50%。",
       "cities": [
         "基隆市"
       ],
@@ -5212,8 +102,8 @@
     {
       "id": "weather-2710f05eb9b5dda0329c257a",
       "category": "天氣預報",
-      "title": "桃園市天氣｜多雲時陰短暫雨",
-      "summary": "氣溫 12～13°C，降雨機率 60%。",
+      "title": "桃園市天氣｜多雲時陰",
+      "summary": "氣溫 12～13°C，降雨機率 20%。",
       "cities": [
         "桃園市"
       ],
@@ -5226,8 +116,8 @@
     {
       "id": "weather-3e227a97b68b36567f0ab04c",
       "category": "天氣預報",
-      "title": "嘉義縣天氣｜多雲時陰",
-      "summary": "氣溫 14～18°C，降雨機率 10%。",
+      "title": "嘉義縣天氣｜多雲時陰短暫雨",
+      "summary": "氣溫 13～18°C，降雨機率 30%。",
       "cities": [
         "嘉義縣"
       ],
@@ -5255,7 +145,7 @@
       "id": "weather-5ceade85313ea451dcc13530",
       "category": "天氣預報",
       "title": "連江縣天氣｜晴時多雲",
-      "summary": "氣溫 9～11°C，降雨機率 10%。",
+      "summary": "氣溫 9～11°C，降雨機率 20%。",
       "cities": [
         "連江縣"
       ],
@@ -5269,7 +159,7 @@
       "id": "weather-5efee94bdd1e40e5795076b8",
       "category": "天氣預報",
       "title": "花蓮縣天氣｜陰天",
-      "summary": "氣溫 15～17°C，降雨機率 20%。",
+      "summary": "氣溫 14～17°C，降雨機率 20%。",
       "cities": [
         "花蓮縣"
       ],
@@ -5282,8 +172,8 @@
     {
       "id": "weather-7b53bc98c58d96a6a6e9f70e",
       "category": "天氣預報",
-      "title": "嘉義市天氣｜多雲時陰",
-      "summary": "氣溫 13～18°C，降雨機率 20%。",
+      "title": "嘉義市天氣｜多雲時陰短暫雨",
+      "summary": "氣溫 13～18°C，降雨機率 30%。",
       "cities": [
         "嘉義市"
       ],
@@ -5297,7 +187,7 @@
       "id": "weather-8a82a1edafcf97fc95fe0445",
       "category": "天氣預報",
       "title": "臺南市天氣｜多雲",
-      "summary": "氣溫 14～18°C，降雨機率 0%。",
+      "summary": "氣溫 14～18°C，降雨機率 20%。",
       "cities": [
         "臺南市"
       ],
@@ -5310,8 +200,8 @@
     {
       "id": "weather-ae5709135360954687d1fc13",
       "category": "天氣預報",
-      "title": "南投縣天氣｜多雲",
-      "summary": "氣溫 13～18°C，降雨機率 20%。",
+      "title": "南投縣天氣｜多雲短暫雨",
+      "summary": "氣溫 13～18°C，降雨機率 30%。",
       "cities": [
         "南投縣"
       ],
@@ -5324,8 +214,8 @@
     {
       "id": "weather-af3a3cf8b9840a285aff742d",
       "category": "天氣預報",
-      "title": "苗栗縣天氣｜多雲短暫雨",
-      "summary": "氣溫 12～15°C，降雨機率 30%。",
+      "title": "苗栗縣天氣｜多雲時晴",
+      "summary": "氣溫 11～15°C，降雨機率 20%。",
       "cities": [
         "苗栗縣"
       ],
@@ -5353,7 +243,7 @@
       "id": "weather-c4caac5544db3bc18b512c8c",
       "category": "天氣預報",
       "title": "臺北市天氣｜陰時多雲短暫雨",
-      "summary": "氣溫 13～14°C，降雨機率 60%。",
+      "summary": "氣溫 12～14°C，降雨機率 60%。",
       "cities": [
         "臺北市"
       ],
@@ -5366,8 +256,8 @@
     {
       "id": "weather-c6388225684cdd1d40822e37",
       "category": "天氣預報",
-      "title": "新竹縣天氣｜多雲短暫雨",
-      "summary": "氣溫 12～14°C，降雨機率 30%。",
+      "title": "新竹縣天氣｜多雲時晴",
+      "summary": "氣溫 12～14°C，降雨機率 20%。",
       "cities": [
         "新竹縣"
       ],
@@ -5380,8 +270,8 @@
     {
       "id": "weather-c687e307e9774fe89e5015d6",
       "category": "天氣預報",
-      "title": "臺中市天氣｜多雲時晴",
-      "summary": "氣溫 13～18°C，降雨機率 20%。",
+      "title": "臺中市天氣｜多雲短暫雨",
+      "summary": "氣溫 13～18°C，降雨機率 30%。",
       "cities": [
         "臺中市"
       ],
@@ -5409,7 +299,7 @@
       "id": "weather-d3b47bbae4614034c8b2187b",
       "category": "天氣預報",
       "title": "高雄市天氣｜晴時多雲",
-      "summary": "氣溫 16～21°C，降雨機率 0%。",
+      "summary": "氣溫 16～21°C，降雨機率 20%。",
       "cities": [
         "高雄市"
       ],
@@ -5422,8 +312,8 @@
     {
       "id": "weather-f01b8a7d09a0353253767934",
       "category": "天氣預報",
-      "title": "雲林縣天氣｜多雲",
-      "summary": "氣溫 13～18°C，降雨機率 20%。",
+      "title": "雲林縣天氣｜多雲短暫雨",
+      "summary": "氣溫 13～18°C，降雨機率 30%。",
       "cities": [
         "雲林縣"
       ],
@@ -6260,60 +1150,18 @@
       "url": "https://data.gov.tw/dataset/26144"
     },
     {
-      "id": "power-5fb65ccaa4add8d3a45edef4",
-      "category": "預定停電",
-      "title": "預定停電｜台電新營區營業處",
-      "summary": "停電範圍：台南市新營區茄苳腳段；工作內容：管線遷移；查詢電話：1911",
+      "id": "water-d93d510e268255d68b47649c",
+      "category": "預定停水",
+      "title": "停水通知｜南投縣南投市",
+      "summary": "影響地區：南投縣/南投市/向陽路、營北路。；原因：[南投市營北路385號漏水搶修。]",
       "cities": [
-        "臺南市"
+        "南投縣"
       ],
-      "district": "",
-      "starts_at": "2027-01-02T08:40:00+08:00",
-      "ends_at": "2027-01-02T10:40:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-6dd325d1ad3da297ef2cc51a",
-      "category": "預定停電",
-      "title": "預定停電｜台電新營區營業處",
-      "summary": "停電範圍：台南市新營區復興路；工作內容：管線遷移；查詢電話：1911",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-02T08:40:00+08:00",
-      "ends_at": "2027-01-02T10:40:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-81f9047c381f4fb54a4dd668",
-      "category": "預定停電",
-      "title": "預定停電｜台電新營區營業處",
-      "summary": "停電範圍：台南市新營區茄苳段；工作內容：管線遷移；查詢電話：1911",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-02T08:40:00+08:00",
-      "ends_at": "2027-01-02T10:40:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-c268cfeb2a7aeae6d0256fbc",
-      "category": "預定停電",
-      "title": "預定停電｜台電新營區營業處",
-      "summary": "停電範圍：台南市新營區嘉芳里；工作內容：管線遷移；查詢電話：1911",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-02T08:40:00+08:00",
-      "ends_at": "2027-01-02T10:40:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
+      "district": "南投市",
+      "starts_at": "2027-01-02T09:00:00+08:00",
+      "ends_at": "2027-01-02T12:00:00+08:00",
+      "source": "台灣自來水公司",
+      "url": "https://data.gov.tw/dataset/6050"
     },
     {
       "id": "power-09ec0c20b2ed966f67e41b09",
@@ -6438,20 +1286,6 @@
       "district": "",
       "starts_at": "2027-01-02T09:00:00+08:00",
       "ends_at": "2027-01-02T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-23b94258ba79d31c0172a0d6",
-      "category": "預定停電",
-      "title": "預定停電｜台電台南區營業處",
-      "summary": "停電範圍：台南市安平區中華西路二段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-02T09:00:00+08:00",
-      "ends_at": "2027-01-02T09:30:00+08:00",
       "source": "台灣電力公司",
       "url": "https://data.gov.tw/dataset/26144"
     },
@@ -7226,20 +2060,6 @@
       "url": "https://data.gov.tw/dataset/26144"
     },
     {
-      "id": "power-f3b4efd28d29310d75dcef7e",
-      "category": "預定停電",
-      "title": "預定停電｜台電台南區營業處",
-      "summary": "停電範圍：台南市中西區中華西路二段；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-02T09:00:00+08:00",
-      "ends_at": "2027-01-02T09:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
       "id": "power-f5486f97ba53a045296566c4",
       "category": "預定停電",
       "title": "預定停電｜台電雲林區營業處",
@@ -7264,34 +2084,6 @@
       "district": "",
       "starts_at": "2027-01-02T09:00:00+08:00",
       "ends_at": "2027-01-02T17:00:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-f7afd02bf8d50c033b550ee3",
-      "category": "預定停電",
-      "title": "預定停電｜台電台南區營業處",
-      "summary": "停電範圍：台南市中西區府前二街；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-02T09:00:00+08:00",
-      "ends_at": "2027-01-02T09:30:00+08:00",
-      "source": "台灣電力公司",
-      "url": "https://data.gov.tw/dataset/26144"
-    },
-    {
-      "id": "power-f8b607a542aeaa6b99439a54",
-      "category": "預定停電",
-      "title": "預定停電｜台電台南區營業處",
-      "summary": "停電範圍：台南市中西區府前一街；工作內容：管線遷移工程；查詢電話：1911",
-      "cities": [
-        "臺南市"
-      ],
-      "district": "",
-      "starts_at": "2027-01-02T09:00:00+08:00",
-      "ends_at": "2027-01-02T09:30:00+08:00",
       "source": "台灣電力公司",
       "url": "https://data.gov.tw/dataset/26144"
     },
@@ -7350,6 +2142,20 @@
       "ends_at": "2027-01-02T11:00:00+08:00",
       "source": "台灣電力公司",
       "url": "https://data.gov.tw/dataset/26144"
+    },
+    {
+      "id": "water-ad496214be789a6ec208bebb",
+      "category": "預定停水",
+      "title": "停水通知｜臺南市仁德區",
+      "summary": "影響地區：臺南市/仁德區/中正路三段。；原因：[仁德區中正路三段419號_200mm破管搶修]",
+      "cities": [
+        "臺南市"
+      ],
+      "district": "仁德區",
+      "starts_at": "2027-01-02T09:01:00+08:00",
+      "ends_at": "2027-01-02T18:00:00+08:00",
+      "source": "台灣自來水公司",
+      "url": "https://data.gov.tw/dataset/6050"
     },
     {
       "id": "power-0a338bf72779b71783acbbe2",
@@ -8262,6 +3068,71 @@
       "url": "https://data.gov.tw/dataset/26144"
     },
     {
+      "id": "water-6e3c0fccb319668e5b792da6",
+      "category": "預定停水",
+      "title": "停水通知｜臺中市大里區",
+      "summary": "影響地區：未提供；原因：未提供",
+      "cities": [
+        "臺中市"
+      ],
+      "district": "大里區",
+      "starts_at": "2027-01-02T10:00:00+08:00",
+      "ends_at": "2027-01-02T16:00:00+08:00",
+      "source": "台灣自來水公司",
+      "url": "https://data.gov.tw/dataset/6050"
+    },
+    {
+      "id": "water-9c045f499736f7586bd25dc9",
+      "category": "預定停水",
+      "title": "停水通知｜彰化縣溪湖鎮",
+      "summary": "影響地區：彰化縣/溪湖鎮/光平街、員鹿路三段、太平街、平等街、彰水路三段、環中街、行政街。；原因：[溪湖鎮光華里100mm破管搶修]",
+      "cities": [
+        "彰化縣"
+      ],
+      "district": "溪湖鎮",
+      "starts_at": "2027-01-02T10:00:00+08:00",
+      "ends_at": "2027-01-02T17:00:00+08:00",
+      "source": "台灣自來水公司",
+      "url": "https://data.gov.tw/dataset/6050"
+    },
+    {
+      "id": "water-f1e90b4796e999bc413257d1",
+      "category": "預定停水",
+      "title": "停水通知｜桃園市大園區",
+      "summary": "影響地區：桃園市/大園區/五權里/中正東路三段、青昇路一段。；原因：[大園區中正東路三段316號前漏水搶修]",
+      "cities": [
+        "桃園市"
+      ],
+      "district": "大園區",
+      "starts_at": "2027-01-02T10:12:00+08:00",
+      "ends_at": "2027-01-02T18:00:00+08:00",
+      "source": "台灣自來水公司",
+      "url": "https://data.gov.tw/dataset/6050"
+    },
+    {
+      "id": "alert-cd074538145a0fe9c7b8f3ec",
+      "category": "天氣警示",
+      "title": "陸上強風特報(黃色燈號)",
+      "summary": "東北風偏強，2日上午至3日晚上蘭嶼、綠島、苗栗縣、臺中市、彰化縣、雲林縣、嘉義縣、臺南市、屏東縣、澎湖縣局部地區有平均風6級以上或陣風8級以上發生的機率(黃色燈號)，請注意。",
+      "cities": [
+        "苗栗縣",
+        "臺中市",
+        "彰化縣",
+        "雲林縣",
+        "嘉義縣",
+        "臺南市",
+        "屏東縣",
+        "臺東縣",
+        "澎湖縣"
+      ],
+      "district": "",
+      "starts_at": "2027-01-02T10:31:00+08:00",
+      "ends_at": "2027-01-03T23:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/",
+      "api_id": "W-C0033-006"
+    },
+    {
       "id": "power-252eaa4c447d45d3b9acf8bd",
       "category": "預定停電",
       "title": "預定停電｜台電台南區營業處",
@@ -9086,6 +3957,622 @@
       "ends_at": "2027-01-02T16:30:00+08:00",
       "source": "台灣電力公司",
       "url": "https://data.gov.tw/dataset/26144"
+    },
+    {
+      "id": "weather-0a679e33ec02f6d8235ec3c9",
+      "category": "天氣預報",
+      "title": "基隆市天氣｜多雲時陰",
+      "summary": "氣溫 13～14°C，降雨機率 20%。",
+      "cities": [
+        "基隆市"
+      ],
+      "district": "",
+      "starts_at": "2027-01-02T18:00:00+08:00",
+      "ends_at": "2027-01-03T06:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-1f01ef33da3e1acddb0164c9",
+      "category": "天氣預報",
+      "title": "屏東縣天氣｜晴時多雲",
+      "summary": "氣溫 14～19°C，降雨機率 10%。",
+      "cities": [
+        "屏東縣"
+      ],
+      "district": "",
+      "starts_at": "2027-01-02T18:00:00+08:00",
+      "ends_at": "2027-01-03T06:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-1f240eef3ee25b26b00d3052",
+      "category": "天氣預報",
+      "title": "新竹市天氣｜晴時多雲",
+      "summary": "氣溫 12～13°C，降雨機率 10%。",
+      "cities": [
+        "新竹市"
+      ],
+      "district": "",
+      "starts_at": "2027-01-02T18:00:00+08:00",
+      "ends_at": "2027-01-03T06:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-436acb5710827531cbac86b5",
+      "category": "天氣預報",
+      "title": "新竹縣天氣｜晴時多雲",
+      "summary": "氣溫 12～13°C，降雨機率 10%。",
+      "cities": [
+        "新竹縣"
+      ],
+      "district": "",
+      "starts_at": "2027-01-02T18:00:00+08:00",
+      "ends_at": "2027-01-03T06:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-4528fe74fb801d8a592de41a",
+      "category": "天氣預報",
+      "title": "彰化縣天氣｜晴時多雲",
+      "summary": "氣溫 12～14°C，降雨機率 10%。",
+      "cities": [
+        "彰化縣"
+      ],
+      "district": "",
+      "starts_at": "2027-01-02T18:00:00+08:00",
+      "ends_at": "2027-01-03T06:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-456d1a6e2361a8636614c1e6",
+      "category": "天氣預報",
+      "title": "臺中市天氣｜晴時多雲",
+      "summary": "氣溫 12～15°C，降雨機率 10%。",
+      "cities": [
+        "臺中市"
+      ],
+      "district": "",
+      "starts_at": "2027-01-02T18:00:00+08:00",
+      "ends_at": "2027-01-03T06:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-4c4dbeeb1587b96a4442f1bc",
+      "category": "天氣預報",
+      "title": "臺北市天氣｜多雲時陰",
+      "summary": "氣溫 12～13°C，降雨機率 20%。",
+      "cities": [
+        "臺北市"
+      ],
+      "district": "",
+      "starts_at": "2027-01-02T18:00:00+08:00",
+      "ends_at": "2027-01-03T06:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-5c7c0670229297ed93752025",
+      "category": "天氣預報",
+      "title": "花蓮縣天氣｜陰天",
+      "summary": "氣溫 15～16°C，降雨機率 20%。",
+      "cities": [
+        "花蓮縣"
+      ],
+      "district": "",
+      "starts_at": "2027-01-02T18:00:00+08:00",
+      "ends_at": "2027-01-03T06:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-76965f862d7d08f8fdd4f42a",
+      "category": "天氣預報",
+      "title": "臺南市天氣｜多雲時晴",
+      "summary": "氣溫 12～15°C，降雨機率 10%。",
+      "cities": [
+        "臺南市"
+      ],
+      "district": "",
+      "starts_at": "2027-01-02T18:00:00+08:00",
+      "ends_at": "2027-01-03T06:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-78a15f8d029502ae1caea7c5",
+      "category": "天氣預報",
+      "title": "臺東縣天氣｜陰天",
+      "summary": "氣溫 16～18°C，降雨機率 20%。",
+      "cities": [
+        "臺東縣"
+      ],
+      "district": "",
+      "starts_at": "2027-01-02T18:00:00+08:00",
+      "ends_at": "2027-01-03T06:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-87ba57e7bce008756aa76a13",
+      "category": "天氣預報",
+      "title": "桃園市天氣｜晴時多雲",
+      "summary": "氣溫 11～12°C，降雨機率 20%。",
+      "cities": [
+        "桃園市"
+      ],
+      "district": "",
+      "starts_at": "2027-01-02T18:00:00+08:00",
+      "ends_at": "2027-01-03T06:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-9029e0c8a303a532327197ed",
+      "category": "天氣預報",
+      "title": "宜蘭縣天氣｜陰天",
+      "summary": "氣溫 13～13°C，降雨機率 20%。",
+      "cities": [
+        "宜蘭縣"
+      ],
+      "district": "",
+      "starts_at": "2027-01-02T18:00:00+08:00",
+      "ends_at": "2027-01-03T06:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-922da25231e8656e18a5f4fb",
+      "category": "天氣預報",
+      "title": "嘉義縣天氣｜晴時多雲",
+      "summary": "氣溫 11～15°C，降雨機率 10%。",
+      "cities": [
+        "嘉義縣"
+      ],
+      "district": "",
+      "starts_at": "2027-01-02T18:00:00+08:00",
+      "ends_at": "2027-01-03T06:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-9c2e8a46325293c387e82ff3",
+      "category": "天氣預報",
+      "title": "澎湖縣天氣｜晴時多雲",
+      "summary": "氣溫 15～16°C，降雨機率 0%。",
+      "cities": [
+        "澎湖縣"
+      ],
+      "district": "",
+      "starts_at": "2027-01-02T18:00:00+08:00",
+      "ends_at": "2027-01-03T06:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-a2a7da3d910573ad15b20626",
+      "category": "天氣預報",
+      "title": "苗栗縣天氣｜晴時多雲",
+      "summary": "氣溫 11～13°C，降雨機率 10%。",
+      "cities": [
+        "苗栗縣"
+      ],
+      "district": "",
+      "starts_at": "2027-01-02T18:00:00+08:00",
+      "ends_at": "2027-01-03T06:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-a4613b39c76e38478277a9b7",
+      "category": "天氣預報",
+      "title": "南投縣天氣｜晴時多雲",
+      "summary": "氣溫 11～15°C，降雨機率 10%。",
+      "cities": [
+        "南投縣"
+      ],
+      "district": "",
+      "starts_at": "2027-01-02T18:00:00+08:00",
+      "ends_at": "2027-01-03T06:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-b79426017160391ecffe7696",
+      "category": "天氣預報",
+      "title": "高雄市天氣｜晴時多雲",
+      "summary": "氣溫 14～19°C，降雨機率 0%。",
+      "cities": [
+        "高雄市"
+      ],
+      "district": "",
+      "starts_at": "2027-01-02T18:00:00+08:00",
+      "ends_at": "2027-01-03T06:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-bf3d02ba9ddf122320a9fa73",
+      "category": "天氣預報",
+      "title": "新北市天氣｜晴時多雲",
+      "summary": "氣溫 12～13°C，降雨機率 20%。",
+      "cities": [
+        "新北市"
+      ],
+      "district": "",
+      "starts_at": "2027-01-02T18:00:00+08:00",
+      "ends_at": "2027-01-03T06:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-c618a5dccc0c1e7c87aec1c9",
+      "category": "天氣預報",
+      "title": "連江縣天氣｜晴時多雲",
+      "summary": "氣溫 10～10°C，降雨機率 0%。",
+      "cities": [
+        "連江縣"
+      ],
+      "district": "",
+      "starts_at": "2027-01-02T18:00:00+08:00",
+      "ends_at": "2027-01-03T06:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-cf28f0b7654047009ebdb454",
+      "category": "天氣預報",
+      "title": "金門縣天氣｜晴時多雲",
+      "summary": "氣溫 10～11°C，降雨機率 0%。",
+      "cities": [
+        "金門縣"
+      ],
+      "district": "",
+      "starts_at": "2027-01-02T18:00:00+08:00",
+      "ends_at": "2027-01-03T06:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-d5c8173920e3cf70993fa8d8",
+      "category": "天氣預報",
+      "title": "嘉義市天氣｜晴時多雲",
+      "summary": "氣溫 10～14°C，降雨機率 10%。",
+      "cities": [
+        "嘉義市"
+      ],
+      "district": "",
+      "starts_at": "2027-01-02T18:00:00+08:00",
+      "ends_at": "2027-01-03T06:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-f6e4228703f4abd00799ee76",
+      "category": "天氣預報",
+      "title": "雲林縣天氣｜晴時多雲",
+      "summary": "氣溫 11～14°C，降雨機率 20%。",
+      "cities": [
+        "雲林縣"
+      ],
+      "district": "",
+      "starts_at": "2027-01-02T18:00:00+08:00",
+      "ends_at": "2027-01-03T06:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-0608b4d1c517b097723573a8",
+      "category": "天氣預報",
+      "title": "宜蘭縣天氣｜陰天",
+      "summary": "氣溫 13～15°C，降雨機率 20%。",
+      "cities": [
+        "宜蘭縣"
+      ],
+      "district": "",
+      "starts_at": "2027-01-03T06:00:00+08:00",
+      "ends_at": "2027-01-03T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-0d6722c8cea836ab93b7f5ad",
+      "category": "天氣預報",
+      "title": "臺南市天氣｜晴時多雲",
+      "summary": "氣溫 12～20°C，降雨機率 0%。",
+      "cities": [
+        "臺南市"
+      ],
+      "district": "",
+      "starts_at": "2027-01-03T06:00:00+08:00",
+      "ends_at": "2027-01-03T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-1b1c7fc27071e7930ddbbd31",
+      "category": "天氣預報",
+      "title": "澎湖縣天氣｜晴時多雲",
+      "summary": "氣溫 15～17°C，降雨機率 0%。",
+      "cities": [
+        "澎湖縣"
+      ],
+      "district": "",
+      "starts_at": "2027-01-03T06:00:00+08:00",
+      "ends_at": "2027-01-03T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-1d538a90dddd99bf31a36cc8",
+      "category": "天氣預報",
+      "title": "臺北市天氣｜多雲",
+      "summary": "氣溫 12～16°C，降雨機率 20%。",
+      "cities": [
+        "臺北市"
+      ],
+      "district": "",
+      "starts_at": "2027-01-03T06:00:00+08:00",
+      "ends_at": "2027-01-03T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-23b0d154952b2f6100ae1dfb",
+      "category": "天氣預報",
+      "title": "桃園市天氣｜晴時多雲",
+      "summary": "氣溫 11～15°C，降雨機率 20%。",
+      "cities": [
+        "桃園市"
+      ],
+      "district": "",
+      "starts_at": "2027-01-03T06:00:00+08:00",
+      "ends_at": "2027-01-03T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-454bb3f5347a93d6fcce5bd4",
+      "category": "天氣預報",
+      "title": "基隆市天氣｜多雲時陰短暫雨",
+      "summary": "氣溫 13～15°C，降雨機率 50%。",
+      "cities": [
+        "基隆市"
+      ],
+      "district": "",
+      "starts_at": "2027-01-03T06:00:00+08:00",
+      "ends_at": "2027-01-03T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-484196cff3a69ec6a2599274",
+      "category": "天氣預報",
+      "title": "新北市天氣｜晴時多雲",
+      "summary": "氣溫 12～16°C，降雨機率 20%。",
+      "cities": [
+        "新北市"
+      ],
+      "district": "",
+      "starts_at": "2027-01-03T06:00:00+08:00",
+      "ends_at": "2027-01-03T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-495aeb7ec7810cc51f0c502e",
+      "category": "天氣預報",
+      "title": "屏東縣天氣｜晴時多雲",
+      "summary": "氣溫 14～24°C，降雨機率 0%。",
+      "cities": [
+        "屏東縣"
+      ],
+      "district": "",
+      "starts_at": "2027-01-03T06:00:00+08:00",
+      "ends_at": "2027-01-03T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-4c473d764c9339883db8832a",
+      "category": "天氣預報",
+      "title": "嘉義市天氣｜晴時多雲",
+      "summary": "氣溫 10～21°C，降雨機率 10%。",
+      "cities": [
+        "嘉義市"
+      ],
+      "district": "",
+      "starts_at": "2027-01-03T06:00:00+08:00",
+      "ends_at": "2027-01-03T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-4c4aa53c880833db6cda2bcb",
+      "category": "天氣預報",
+      "title": "南投縣天氣｜晴時多雲",
+      "summary": "氣溫 11～20°C，降雨機率 10%。",
+      "cities": [
+        "南投縣"
+      ],
+      "district": "",
+      "starts_at": "2027-01-03T06:00:00+08:00",
+      "ends_at": "2027-01-03T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-4d36d7c46fcfee098bed16b2",
+      "category": "天氣預報",
+      "title": "彰化縣天氣｜晴時多雲",
+      "summary": "氣溫 12～19°C，降雨機率 0%。",
+      "cities": [
+        "彰化縣"
+      ],
+      "district": "",
+      "starts_at": "2027-01-03T06:00:00+08:00",
+      "ends_at": "2027-01-03T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-4db752ffad716cabeb9ddd4c",
+      "category": "天氣預報",
+      "title": "新竹市天氣｜晴時多雲",
+      "summary": "氣溫 12～16°C，降雨機率 10%。",
+      "cities": [
+        "新竹市"
+      ],
+      "district": "",
+      "starts_at": "2027-01-03T06:00:00+08:00",
+      "ends_at": "2027-01-03T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-4e25c64d463b99c13000f624",
+      "category": "天氣預報",
+      "title": "臺中市天氣｜晴時多雲",
+      "summary": "氣溫 12～20°C，降雨機率 10%。",
+      "cities": [
+        "臺中市"
+      ],
+      "district": "",
+      "starts_at": "2027-01-03T06:00:00+08:00",
+      "ends_at": "2027-01-03T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-56b5d0b49b0fe26b8ca100c9",
+      "category": "天氣預報",
+      "title": "雲林縣天氣｜晴時多雲",
+      "summary": "氣溫 11～20°C，降雨機率 10%。",
+      "cities": [
+        "雲林縣"
+      ],
+      "district": "",
+      "starts_at": "2027-01-03T06:00:00+08:00",
+      "ends_at": "2027-01-03T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-5fa899b48f83615e17f22628",
+      "category": "天氣預報",
+      "title": "臺東縣天氣｜多雲時陰",
+      "summary": "氣溫 16～21°C，降雨機率 20%。",
+      "cities": [
+        "臺東縣"
+      ],
+      "district": "",
+      "starts_at": "2027-01-03T06:00:00+08:00",
+      "ends_at": "2027-01-03T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-66a86abd974d73d7dd967fec",
+      "category": "天氣預報",
+      "title": "高雄市天氣｜晴時多雲",
+      "summary": "氣溫 14～21°C，降雨機率 0%。",
+      "cities": [
+        "高雄市"
+      ],
+      "district": "",
+      "starts_at": "2027-01-03T06:00:00+08:00",
+      "ends_at": "2027-01-03T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-6f2d99e4ab79b04c22f93fbc",
+      "category": "天氣預報",
+      "title": "苗栗縣天氣｜晴時多雲",
+      "summary": "氣溫 11～16°C，降雨機率 10%。",
+      "cities": [
+        "苗栗縣"
+      ],
+      "district": "",
+      "starts_at": "2027-01-03T06:00:00+08:00",
+      "ends_at": "2027-01-03T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-75649aaa90be778ccdb9d4eb",
+      "category": "天氣預報",
+      "title": "嘉義縣天氣｜晴時多雲",
+      "summary": "氣溫 11～20°C，降雨機率 0%。",
+      "cities": [
+        "嘉義縣"
+      ],
+      "district": "",
+      "starts_at": "2027-01-03T06:00:00+08:00",
+      "ends_at": "2027-01-03T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-a0cbf4c18c55fb94b516022a",
+      "category": "天氣預報",
+      "title": "連江縣天氣｜晴時多雲",
+      "summary": "氣溫 10～11°C，降雨機率 0%。",
+      "cities": [
+        "連江縣"
+      ],
+      "district": "",
+      "starts_at": "2027-01-03T06:00:00+08:00",
+      "ends_at": "2027-01-03T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-b6355eeec8800dd93d07a3a8",
+      "category": "天氣預報",
+      "title": "新竹縣天氣｜晴時多雲",
+      "summary": "氣溫 12～16°C，降雨機率 10%。",
+      "cities": [
+        "新竹縣"
+      ],
+      "district": "",
+      "starts_at": "2027-01-03T06:00:00+08:00",
+      "ends_at": "2027-01-03T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-deec96e5c1de43bfd08f9247",
+      "category": "天氣預報",
+      "title": "金門縣天氣｜晴時多雲",
+      "summary": "氣溫 10～14°C，降雨機率 0%。",
+      "cities": [
+        "金門縣"
+      ],
+      "district": "",
+      "starts_at": "2027-01-03T06:00:00+08:00",
+      "ends_at": "2027-01-03T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
+    },
+    {
+      "id": "weather-f45e1c21c8fdfb44f31023f7",
+      "category": "天氣預報",
+      "title": "花蓮縣天氣｜陰時多雲",
+      "summary": "氣溫 15～17°C，降雨機率 20%。",
+      "cities": [
+        "花蓮縣"
+      ],
+      "district": "",
+      "starts_at": "2027-01-03T06:00:00+08:00",
+      "ends_at": "2027-01-03T18:00:00+08:00",
+      "source": "中央氣象署",
+      "url": "https://www.cwa.gov.tw/"
     },
     {
       "id": "power-88171b8771ec78953783705e",
